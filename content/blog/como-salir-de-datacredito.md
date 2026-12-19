@@ -1,10 +1,10 @@
 ---
-title: "Cómo salir de Datacrédito en Colombia 2026: plazos, aviso 20 días y borrado"
-description: "Cuándo se borra el reporte en Datacrédito Experian: aviso 20 días, doble de la mora máximo 4 años y 8 años sin pago. Cómo consultar en MiDatacrédito, retirarse y cancelar suscripción. Guía con modelo."
+title: "Cómo salir de Datacrédito: borrar o cancelar MiDatacrédito"
+description: "Cuándo se borra el reporte en Datacrédito (doble de la mora, máx. 4 años) y cómo cancelar MiDatacrédito: pasos, canales oficiales y precios 2026."
 date: "2026-10-14"
 slug: "como-salir-de-datacredito"
-cover: "/images/blog/como-salir-de-datacredito-cover-1200x630.webp"
-thumbnail: "/images/blog/como-salir-de-datacredito-thumb-600x315.webp"
+cover: "https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/como-salir-de-datacredito/como-salir-de-datacredito-cover-1200x630.webp"
+thumbnail: "https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/como-salir-de-datacredito/como-salir-de-datacredito-thumb-600x315.webp"
 coverAlt: "Persona revisando reporte de Datacrédito Experian en computador para verificar aviso 20 días y fecha de pago"
 tags: "Datacrédito, Ley 1266, Ley 2157, Centrales de Riesgo, Habeas Data"
 author: "Carlos Salamanca"
@@ -15,7 +15,8 @@ author: "Carlos Salamanca"
 > - Si nunca pagó, caduca a los 8 años desde que entró en mora y deben borrarlo.
 > - Si no le avisaron 20 días antes de reportarlo, puede pedir retiro inmediato si la deuda está pagada; si no, se retira pero pueden volver a reportar tras avisar.
 > - La amnistía de 12 meses de la Ley 2157 ya pasó: hoy no hay borrado en 6 meses por pagar rápido.
-> - Suplantación (crédito que no pediste) se borra con denuncia por falsedad personal y petición especial, no con este flujo.
+> - ¿Solo quiere cancelar la suscripción de MiDatacrédito? Eso no borra el reporte: pasos, precios oficiales 2026 y canales están en la primera sección.
+> - Suplantación (un crédito que usted no pidió) se borra con denuncia por falsedad personal y petición especial, no con este flujo.
 
 ---
 
@@ -23,14 +24,63 @@ author: "Carlos Salamanca"
 
 Ejemplo: usted se atrasó 4 meses con una tarjeta, pagó todo y meses después sigue apareciendo como "cliente con mora" al pedir un crédito. Le dijeron que "eso dura 4 años siempre". No es así.
 
-Casos como este se repiten porque el reporte no se borra al pagar. La Ley 1266 de 2008 y la reforma 2157 de 2021 (borrón y cuenta nueva) fijan reglas de permanencia y una sola forma de salir: el tiempo. Entender ese reloj evita que pagues dos veces: una al banco y otra esperando de más en Datacrédito.
+Casos como este se repiten porque el reporte no se borra al pagar. La Ley 1266 de 2008 y la reforma 2157 de 2021 (borrón y cuenta nueva) fijan reglas de permanencia y una sola forma de salir: el tiempo. Entender ese reloj evita que usted pague dos veces: una al banco y otra esperando de más en Datacrédito.
 
 En este artículo encontrará:
+- Cómo cancelar la suscripción de MiDatacrédito: pasos, canales oficiales, precios vigentes en 2026 y qué hacer si le siguen cobrando
 - Cuánto dura el reporte si ya pagó (doble de la mora, tope 4 años) con ejemplos
 - Cuándo caduca a los 8 años aunque no haya pagado
-- Cuándo el reporte es nulo por falta de aviso de 20 días
+- Cuándo puede pedir retiro por falta de aviso de 20 días
 - Por qué la amnistía de 6 meses ya no aplica
-- Cómo pedir el borrado con derecho de petición y qué hacer si te niegan
+- Cómo pedir el borrado con derecho de petición y qué hacer si le niegan
+
+---
+
+<!-- type: body-explanation -->
+## ¿Cómo cancelar la suscripción de MiDatacrédito y salirse de Experian?
+
+Cancelar la suscripción de MiDatacrédito y retirar un reporte negativo son trámites distintos. Cancelar solo detiene el cobro del plan y el acceso a las funciones pagas; no borra el reporte ni cambia su historial. Si lo que busca es eliminar un dato negativo, siga con la sección de permanencia y luego con "Cómo pedir el borrado paso a paso".
+
+### ¿Cuánto cuesta MiDatacrédito en 2026?
+
+Los precios publicados por MiDatacrédito, vigentes desde el 1 de octubre de 2026, son [Comparación de planes](https://www.midatacredito.com/comparacion-planes):
+
+| Plan | Precio mensual |
+|---|---|
+| Perfil de Crédito | $26.900 |
+| Protege tus Datos | $31.900 |
+| Protección Premium | $33.900 |
+
+Los planes trimestrales y anuales tienen descuento sobre ese valor mensual. Si en su extracto ve un cobro cercano a $20.000, puede corresponder a un precio anterior a octubre de 2026 o a un plan legado: revise cuál plan tiene activo antes de reclamar.
+
+### Paso a paso para cancelar por internet
+
+1. Ingrese a [MiDatacrédito](https://www.midatacredito.com) con su número de cédula y contraseña.
+2. En la esquina superior derecha abra su perfil y busque **Mi Suscripción** o **Administrar mi plan**.
+3. En el detalle del plan activo elija **Cancelar suscripción** o **Cambiar al Plan Gratuito**. Confirme los avisos hasta la pantalla final de cancelación.
+4. Elimine el medio de pago guardado y conserve un pantallazo o el correo de confirmación.
+
+La ubicación exacta del botón puede variar según la versión del portal. Si no encuentra la opción, use los canales oficiales que publica MiDatacrédito en su [blog de precios](https://blog.midatacredito.com/conoce-los-nuevos-precios-de-tu-plan-perfil-de-credito/): su cuenta en `www.midatacredito.com`, la línea **(601) 743 0606** o el correo **servicioalciudadano@experian.com**.
+
+### Plantilla de correo para cancelar la suscripción
+
+> **Asunto:** Solicitud de cancelación membresía MiDatacrédito
+>
+> Envío solicitud formal de cancelación del plan [nombre del plan] que tengo activo desde [fecha de inicio]. Solicito que se detenga la renovación automática y que se confirme la cancelación por escrito.
+>
+> Nombre completo: [ ]
+> Número de cédula: [ ]
+> Correo electrónico: [ ]
+> Teléfono: [ ]
+> Fecha: [ ]
+
+Envíelo al correo oficial y guarde el radicado y la respuesta. Si el plan se contrató por internet y no han pasado cinco (5) días hábiles desde la compra, puede solicitar el derecho de retracto del [artículo 47 de la Ley 1480 de 2011](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44306), salvo las excepciones que ese mismo artículo prevé.
+
+### ¿Qué hacer si le siguen cobrando después de cancelar?
+
+- **Cobro no reconocido:** reclame por escrito a Experian a `servicioalciudadano@experian.com` y a su banco o emisor de la tarjeta. Pida la reversión o la cancelación del débito automático del comercio y guarde los radicados. Si no le resuelven, puede presentar queja ante la Superintendencia de Industria y Comercio (SIC).
+- **Sigue apareciendo reportado:** la cancelación no elimina el reporte. El dato negativo se rige por los plazos de permanencia o por la falta de aviso de 20 días que se explican abajo.
+- **Pagó el plan creyendo que limpiaría su historial:** la suscripción es un servicio de consulta y monitoreo; no borra reportes ni sube el score por sí sola. La consulta de la propia historia de crédito es gratuita al menos una vez al mes en [MiDatacrédito](https://www.midatacredito.com).
 
 ---
 
@@ -66,7 +116,7 @@ Caduca a los 8 años contados desde la mora y se pide por escrito. No se le agre
 
 Antes de reportarlo, la fuente (banco, cooperativa, comercio) debe avisarle con 20 días calendario de antelación [Caracol Radio](https://caracol.com.co/2026/09/20/modelo-de-derecho-de-peticion-para-solicitar-salir-de-datacredito-2026-quienes-pueden-hacerlo/).
 
-Si no le avisaron 20 días calendario antes, puede pedir retiro inmediato si la deuda está pagada; si no está pagada, se retira pero la fuente puede volver a reportar tras avisar bien. No es "nulo" ni le permite salir sin pagar.
+Si no le avisaron 20 días calendario antes, puede pedir retiro inmediato si la deuda está pagada; si no está pagada, se retira pero la fuente puede volver a reportar tras avisar bien. No es "nulo" ni le permite salir sin pagar. El trámite está detallado en [Reporte Datacrédito sin aviso 20 días: cómo pedir retiro](/blog/reporte-datacredito-sin-aviso-20-dias).
 
 Cómo se prueba: la entidad debe guardar guía de correo certificado de empresa postal autorizada. Si no la tiene, la Corte Constitucional ha ordenado el retiro. En su petición pida expresamente "copia de la comunicación previa de 20 días con guía postal".
 
@@ -99,20 +149,20 @@ Hágalo por escrito y simultáneo a la entidad que lo reportó y a la central (D
 3. Petición: solicite retiro por cumplimiento de permanencia (doble/4 años) o por caducidad 8 años o por falta de aviso 20 días.
 4. Fundamentos: cita art. 13 Ley 1266 modificado por Ley 2157 y art. 12 para aviso.
 5. Pruebas: paz y salvo, extracto, pantallazo de MiDatacrédito, copia de cédula.
-6. Notificación: correo y dirección donde te responden.
+6. Notificación: correo y dirección donde le responden.
 
 Radique por formulario web de la entidad y de Datacrédito, o en centro de experiencia presencial, o con carta autenticada ante notario con copia de cédula. Guarde el radicado.
 
-La entidad tiene 15 días hábiles para responder. Si no responde, hay silencio positivo en habeas data y debe exigir borrado. Si niega, puede reponer y luego acudir a la Superintendencia de Industria y Comercio (SIC) o tutela por habeas data, buen nombre y mínimo vital. La tutela se falla en 10 días hábiles.
+La entidad o el operador tienen 15 días hábiles para resolver el reclamo, prorrogables por 8 días hábiles (art. 16, numeral II, Ley 1266 de 2008). Si en ese plazo no hay respuesta, la Ley 1266 (art. 16, numeral 8, adicionado por la Ley 2157) prevé un silencio con efectos favorables para el titular; no es un silencio administrativo positivo, como precisó la Corte Constitucional en la [Sentencia C-282 de 2021](https://www.corteconstitucional.gov.co/relatoria/2021/C-282-21). Úselo como argumento en su reclamación y, si no responden, presente queja ante la Superintendencia de Industria y Comercio (SIC) o la Superintendencia Financiera de Colombia (SFC), según la entidad. Si le niegan el retiro sin fundamento, puede acudir a la tutela por habeas data.
 
-Si tu caso es suplantación (crédito que no pediste), no uses este flujo. Ve a [Ley 2573 si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga) con denuncia por falsedad personal.
+Si su caso es de suplantación (un crédito que usted no pidió), no use este flujo. Acuda a [Ley 2573 si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga) con denuncia por falsedad personal.
 
 ---
 
 <!-- type: body-comparison -->
-## Tabla: cuánto te queda según tu caso
+## Tabla: cuánto le queda según su caso
 
-| Tu situación | Tiempo de mora | Permanencia tras pago | Qué pedir |
+| Su situación | Tiempo de mora | Permanencia tras pago | Qué pedir |
 |---|---|---|---|
 | Pagó, mora corta | <24 meses, ej 5 meses | Doble: 10 meses | Petición por cumplimiento de permanencia |
 | Pagó, mora larga | >24 meses, ej 3 años | Tope 4 años | Petición tope 4 años |
@@ -125,17 +175,17 @@ Si su mora fue de 4 meses y pagó hace 5 meses, ya debería estar por salir. Si 
 ---
 
 <!-- type: body-explanation -->
-## Qué no te borra Datacrédito aunque pagues
+## Qué no le borra Datacrédito aunque pague
 
 - El reporte no se borra al día siguiente del pago. Siempre queda el doble o 4 años.
-- Pagar no borra el historial positivo de 48 meses: verás "al día" en los últimos meses, pero el negativo viejo sigue hasta que cumpla su tiempo.
+- Pagar no borra el historial positivo de 48 meses: verá "al día" en los últimos meses, pero el negativo viejo sigue hasta que cumpla su tiempo.
 - Estar a paz y salvo no es lo mismo que estar sin reporte. El paz y salvo prueba pago, pero no adelanta el reloj.
 - Cambiar de número o de cédula no borra el reporte.
 
 ---
 
 <!-- type: body-how-to -->
-## Cómo consultar tu reporte gratis en Midatacrédito sin pagar intermediarios
+## Cómo consultar su reporte gratis en Midatacrédito sin pagar intermediarios
 
 No necesita pagar $30.000 a un tramitador. Datacrédito Experian le deja ver su historia gratis una vez al mes en [Midatacrédito](https://www.midatacredito.com).
 
@@ -149,17 +199,6 @@ No necesita pagar $30.000 a un tramitador. Datacrédito Experian le deja ver su 
 Para TransUnion (antiguo CIFIN) el proceso es similar en `transunion.co` con "Tu historia". Si lo reportaron en las dos centrales, debe pedir el borrado en las dos por separado, porque son bases distintas.
 
 Guarde el PDF con nombre `MiDatacredito_YYYY-MM-DD.pdf` y no lo edite.
-
----
-
-<!-- type: body-how-to -->
-## Cómo retirarse de Datacrédito Experian y salirse de MiDatacrédito: suscripción y reportes
-
-Salir de Datacrédito no es lo mismo que cancelar la suscripción de MiDatacrédito. Son dos cosas distintas y conviene separarlas.
-
-**Retirarse de Datacrédito Experian:** usted no se "retira" como de una lista. Lo que se retira es el reporte negativo cuando cumple su permanencia (doble de la mora máximo 4 años, o 8 años sin pago) o cuando no hubo aviso de 20 días. Para ello radique la petición del apartado anterior. Sin ese fundamento, Experian no elimina el dato. Vea también [Reporte sin aviso 20 días: cómo pedir retiro](/blog/reporte-datacredito-sin-aviso-20-dias).
-
-**Salirse de MiDatacrédito y cancelar la suscripción de $20.000:** si lo que desea es dejar de pagar la suscripción mensual, cancele en `midatacredito.com` > Mi cuenta > Suscripción > Cancelar. Conserve el comprobante. Cancelar la suscripción no borra el reporte; solo deja de ver el monitoreo. Si le siguen descontando después de cancelar, radique reclamación a Experian Colombia por cobro no autorizado y conserve la constancia. Si ya canceló y le sigue apareciendo el reporte, el camino es la petición por permanencia, no la cancelación del servicio.
 
 ---
 
@@ -197,7 +236,13 @@ Su score no sube por arte de magia al borrar. Datacrédito y TransUnion actualiz
 
 **¿La amnistía de 6 meses sigue?** No. Fue régimen de transición ya vencido de la Ley 2157.
 
-**¿Cuánto se demora la respuesta?** 15 días hábiles. Si no responden o niegan sin fundamento, tutela en 10 días.
+**¿Cuánto se demora la respuesta?** El reclamo debe resolverse en 15 días hábiles, prorrogables por 8 días hábiles más. Si no responden, la ley prevé el silencio con efectos favorables del artículo 16, numeral 8, de la Ley 1266; si le niegan sin fundamento, puede acudir a la SIC, a la SFC según la entidad o a la tutela por habeas data.
+
+**¿Cómo me retiro de Datacrédito Experian?** Retirarse no es cerrar la cuenta ni cancelar la suscripción: es conseguir que se elimine el reporte negativo cuando ya cumplió su tiempo de permanencia o cuando no hubo aviso de 20 días. El paso a paso está en la sección de borrado.
+
+**¿Por qué Experian Colombia me cobra alrededor de $20.000?** Puede ser un plan de MiDatacrédito con precio anterior a octubre de 2026 o un plan legado. Revise su suscripción y, si el cobro no corresponde a un plan que contrató, reclame a Experian y a su banco; si no le resuelven, acuda a la SIC.
+
+**¿Cómo cancelo el cobro en la tarjeta por MiDatacrédito?** Cancele el plan en el portal o por los canales oficiales, elimine el medio de pago guardado y, si el débito continúa, pida a su banco bloquear el cobro recurrente del comercio.
 
 **¿Me borran todo si tenía 3 reportes?** Cada obligación tiene su reloj. Una puede estar por salir y otra no.
 
@@ -214,7 +259,9 @@ Su score no sube por arte de magia al borrar. Datacrédito y TransUnion actualiz
 2. Calcule su reloj: doble de la mora o 4 años, o 8 años si nunca pagó.
 3. Radique derecho de petición a la entidad y a Datacrédito pidiendo retiro por cumplimiento de permanencia o por falta de aviso de 20 días, con paz y salvo y copia de cédula.
 
-En SK Soluciones revisamos su reporte y le decimos si ya cumplió el tiempo, si le falta o si su reporte es nulo por falta de aviso. Si su reporte es por fraude, la ruta es [Ley 2573](/blog/ley-2573-si-es-fraude-no-se-paga) (centrales desde el 19 de noviembre de 2026), no este flujo.
+Si solo quiere cancelar la suscripción de MiDatacrédito, no necesita este trámite: siga los pasos de la primera sección de este artículo.
+
+En SK Soluciones revisamos su reporte y le decimos si ya cumplió el tiempo, si le falta o si su reporte se puede retirar por falta de aviso. Si su reporte es por fraude, la ruta es [Ley 2573](/blog/ley-2573-si-es-fraude-no-se-paga) (centrales desde el 19 de noviembre de 2026), no este flujo.
 
 ¿Quiere que revisemos su caso? Cuéntenos en [asesoría inicial](/landing/asesoria-inicial#consulta) qué entidad lo reportó, cuánto debía, cuándo pagó y si le avisaron antes de reportarlo.
 
