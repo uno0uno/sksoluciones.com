@@ -1,179 +1,178 @@
 ---
-title: Cómo reclamar fraude bancario en Colombia: vishing, phishing, cambiazo y SIM swapping
+title: Cómo reclamar fraude bancario en Colombia: escrito y SFC
 date: 2026-10-14
-description: Guía para reclamar fraude bancario en Colombia por vishing, phishing, cambiazo, SIM swapping, PSE, Nequi, Bancolombia y Davivienda: pasos ante banco, Fiscalía y Superfinanciera.
+description: Cómo reclamar fraude bancario en Colombia por vishing, phishing, smishing o SIM swapping: escrito al banco, pruebas y demanda ante la SFC.
 slug: como-reclamar-fraude-bancario
 cover: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/como-reclamar-fraude-bancario/como-reclamar-fraude-cover-1200x630.webp
 thumbnail: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/como-reclamar-fraude-bancario/como-reclamar-fraude-thumb-600x315.webp
-coverAlt: Persona bloqueando app bancaria tras fraude por llamada falsa
-tags: Fraude Bancario, Reclamación Bancaria, Vishing, Phishing, SFC, Nequi, Bancolombia
+coverAlt: Persona bloqueando aplicación bancaria tras llamada falsa mientras redacta el reclamo escrito por fraude
+tags: Fraude Bancario, Reclamación Bancaria, Vishing, Phishing, SFC
 author: Carlos Salamanca
 ---
 
 > **TL;DR — 45 segundos**
-> - Si le vaciaron la cuenta por vishing, phishing, smishing, cambiazo, SIM swapping o PSE, **reclame primero al banco por escrito y guarde el radicado**. El banco tiene 15 días hábiles para responder.
-> - Denuncie ante la Fiscalía lo antes posible y guarde el SPOA. El banco y la Superfinanciera se lo van a pedir.
-> - Si el banco niega o no responde en 15 días hábiles, puede presentar demanda ante la Superintendencia Financiera. Sin abogado, si el asunto es menor a 40 salarios mínimos (SMLMV).
-> - Ningún banco le pide claves por enlace o llamada. El dominio oficial de Bancolombia es `bancol.co`. Si digitó datos en un enlace, bloquee y cambie las claves de inmediato.
-> - Si además le abrieron un crédito a su nombre, aplica la Ley 2573. Vea [Ley 2573 si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga).
+> - Reclame por escrito al banco y guarde el radicado; tiene 15 días hábiles para responder [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/).
+> - Pida soportes, constancia del estado del producto y explicación de controles: Ley 1328 de 2009, artículo 7, literales g, j, q y r [Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=36841).
+> - Cuente los hechos sin calificarse: "Recibí una llamada que suplantó al banco y a las 9:51 dicté el código que me llegó". No afirme algo que no ocurrió.
+> - Denuncie en la Policía (CAI Virtual) o la Fiscalía y guarde el SPOA. La Superfinanciera recomienda guardar las evidencias como prueba [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/).
+> - Si niegan o no responden en 15 días hábiles, evalúe la demanda ante la Superfinanciera: sin abogado si es menor a 40 SMLMV. La queja no obliga al banco ni es paso previo obligatorio. Primeras horas: [Fraude bancario: qué hacer si le vaciaron la cuenta](/blog/fraude-bancario-que-hacer).
 
 ---
 
 <!-- type: intro -->
 
-Ejemplo: usted recibe una llamada de alguien que dice ser del banco para validar una compra que no hizo. Le piden ingresar a un enlace que imita la sucursal virtual. Minutos después ve un débito por PSE a una cuenta que no reconoce. Al reclamar, el banco le responde que usted entregó los datos voluntariamente.
+Caso ilustrativo: los datos son ficticios. Usted recibe una llamada que dice ser de su banco, ingresa a un enlace que imita la sucursal virtual y minutos después ve un débito por PSE que no reconoce. Al reclamar, el banco responde que usted entregó los datos voluntariamente.
 
-Este libreto se repite en distintas ciudades y con distintos bancos. No es un problema de una sola entidad: los bancos y las billeteras digitales han publicado alertas sobre llamadas, SMS y páginas falsas, y el SIM swapping puede dejar el celular sin señal y la cuenta vacía en minutos.
+Los primeros pasos para bloquear y guardar pruebas están en la guía de qué hacer en las primeras horas. Aquí se explica el trámite que sigue: el escrito de reclamación, qué pedir y decir, la denuncia como prueba y la escalada ante la Superfinanciera.
 
 En este artículo encontrará:
-- Cómo identificar la modalidad (vishing, phishing, smishing, pharming, cambiazo, SIM swapping, PSE o Nequi), porque cambia el reclamo
-- Qué hacer en las primeras 2 horas
-- Cómo reclamar por escrito al banco sin frases que se usen en su contra
-- Cuándo y cómo escalar a la Superfinanciera
-- Qué pruebas guardar
-
----
-
-<!-- type: body-explanation -->
-## Qué le pasó: ponga nombre a la modalidad
-
-El banco le va a pedir que describa lo ocurrido. Si nombra bien la modalidad, el reclamo llega por el canal correcto.
-
-**Vishing.** Recibe una llamada. El número parece del banco y una grabación o un supuesto asesor le dice que hay un fraude y que debe validar datos o llamar a otro número. Bancolombia describe este tipo de llamadas en su guía de fraude [Bancolombia](https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/que-hacer-en-caso-de-fraude-bancario).
-
-**Phishing y smishing.** Llega un correo o un SMS que parece del banco: "transferencia pendiente, acepte aquí". El enlace lleva a una página falsa que pide usuario y clave. El smishing es la misma técnica por SMS, y es la que más rápido vacía cuentas.
-
-**Pharming.** Usted no recibe ninguna llamada. La página que abre ya es falsa: al escribir sus datos, el atacante los captura.
-
-**Cambiazo.** Alguien se ofrece a ayudarle en el cajero y le cambia la tarjeta, o le dice que enviará a alguien a recoger la tarjeta "por seguridad". Después aparecen compras en otra ciudad.
-
-**SIM swapping.** Su celular queda "sin servicio" de repente. Puede tratarse de una SIM duplicada: el atacante intercepta los SMS con los códigos del banco. El corte de señal es la alerta más visible [El Universal](https://www.eluniversal.com.co/colombia/2025/08/13/sim-swapping-en-colombia-asi-duplican-tu-tarjeta-sim-para-robar-tu-dinero-en-minutos/).
-
-**PSE, Nequi, Daviplata y Bre-B.** Débitos PSE o envíos a llaves Bre-B que usted no autorizó. Nequi indica que no pide claves completas por enlaces externos.
-
-En el reclamo, ponga datos concretos: fecha, hora, canal, valor y cuenta destino. Por ejemplo: "llamada de supuesto asesor el 14/10 a las 10:14; enlace recibido por SMS; débito PSE de $4.300.000 a una cuenta que no reconozco". Evite escribir "me robaron".
+- Cómo reclamar por escrito, con un modelo rellenable
+- Qué pedir con base en la Ley 1328 de 2009, artículo 7, literales g, j, q y r
+- Qué narrar y evitar según la modalidad del fraude
+- Denuncia como prueba y cuándo ir a la Superfinanciera
+- Cuándo aplica la Ley 2573 de 2026 y sus dos ramas
 
 ---
 
 <!-- type: body-how-to -->
-## Las primeras 2 horas: corte el sangrado
+## Antes del escrito: bloquee y guarde pruebas
 
-Haga esto en orden y por canales oficiales. No llame al número que llegó por SMS.
+Si el fraude acaba de ocurrir, atienda primero el bloqueo y la evidencia. El detalle está en [Fraude bancario: qué hacer si le vaciaron la cuenta](/blog/fraude-bancario-que-hacer). Para el reclamo escrito, asegure esto:
 
-1. **Bloquee.** Si aún puede entrar a la app, desactive los productos. Si no, llame a la línea del reverso de la tarjeta o vaya a una sucursal con su cédula y pida el bloqueo de tarjeta y clave. Bancolombia publica el WhatsApp 300 887 6817 y el correo correosospechoso@bancolombia.com.co para reportar mensajes sospechosos [Bancolombia](https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/que-hacer-en-caso-de-fraude-bancario).
-2. **Aísle el canal.** Si fue SIM swapping, llame al operador desde otro teléfono para bloquear la SIM duplicada y cualquier portabilidad. Si fue un enlace, no vuelva a abrirlo.
-3. **Cambie las claves** desde un dispositivo limpio y active el doble factor por app, no por SMS.
-4. **Guarde todo:** SMS con remitente y hora, enlace, pantallazos del débito, hora de la llamada, número que lo contactó y extracto. Sin pruebas, la Superfinanciera no puede avanzar.
-5. **Si fue PSE o Nequi, avise al banco receptor** y pida constancia de su aviso. Esa constancia sirve para la trazabilidad del caso.
+1. **Bloquee** los productos por la app o el canal oficial de su entidad, no por el número ni el enlace del mensaje. En Bancolombia puede reportar mensajes sospechosos al WhatsApp 300 887 6817 y al correo correosospechoso@bancolombia.com.co [Bancolombia](https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/que-hacer-en-caso-de-fraude-bancario). Pida constancia con fecha y hora.
+2. **Aísle el canal.** Si el celular quedó sin servicio de repente, puede ser SIM swapping (duplicación de la tarjeta SIM): llame al operador desde otro teléfono y avise al banco. No vuelva a abrir el enlace [El Universal](https://www.eluniversal.com.co/colombia/2025/08/13/sim-swapping-en-colombia-asi-duplican-tu-tarjeta-sim-para-robar-tu-dinero-en-minutos/).
+3. **Cambie las claves** desde un dispositivo limpio y active el doble factor por aplicación, no por SMS.
+4. **Guarde todo** con fecha: mensaje o correo con remitente y hora, enlace completo, extracto con número de operación, pantallazos y constancia de bloqueo. La Superintendencia pide datos de contacto, relato claro y pruebas; sin eso el trámite queda incompleto [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/).
+5. **Avise al banco receptor** si fue débito PSE o envío a billetera digital o llave Bre-B, y pida constancia.
 
-Cuente lo que pasó, sin calificarse. Diga: "Recibí una llamada que suplantó al banco y a las 9:51 dicté el código que me llegó al celular". Evite: "Entregué la clave voluntariamente", porque el banco puede usar esa frase en su contra.
+Cuente los hechos sin calificarse: "Recibí una llamada que suplantó al banco y a las 9:51 dicté el código que me llegó". Evite "Entregué la clave voluntariamente" o "me descuidé": el banco puede usar esa frase en su contra. No oculte ni cambie los hechos.
 
 ---
 
 <!-- type: body-how-to -->
-## Cómo reclamar por escrito al banco
+## Cómo reclamar por escrito al banco paso a paso
 
-El reclamo escrito es el que queda como prueba. Una llamada no deja expediente.
+El reclamo escrito queda como prueba y permite contar los 15 días hábiles. Redáctelo con un hecho por párrafo y pida radicado y copia en PDF.
 
-Estructure el escrito con un hecho por párrafo:
-- **Producto afectado:** cuenta de ahorros o tarjeta, con los últimos dígitos.
-- **Qué pasó:** modalidad, fecha, hora, canal, valor y cuenta destino si la vio.
-- **Qué pide:** reversión de la operación no autorizada, explicación de los controles de autenticación aplicados y copia de los soportes de la operación.
-- **Qué anexa:** pantallazos, extracto y la denuncia si ya la tiene.
+Incluya su nombre, documento, producto y entidad; los hechos (modalidad, fecha, hora, canal, valor, operación y destino); las peticiones con su base legal; los anexos (extracto, pantallazos, constancia de bloqueo, denuncia y certificación del operador si hubo SIM swapping); y el correo o dirección para notificaciones. No pida "que me ayuden": pida que se revierta la operación no autorizada o no reconocida y que se informe qué validación de seguridad se aplicó.
 
-No pida "que me ayuden". Pida "que se revierta la operación no autorizada y que se informe qué validación de seguridad se aplicó".
+### Modelo rellenable
 
-**Dónde radicar.** En Bancolombia, por sucursal física o por la Sucursal Telefónica. En Davivienda, Nequi y Daviplata, por la app o la línea oficial, nunca por el enlace del mensaje. En todos los casos pida número de radicado y guarde el PDF. El banco tiene 15 días hábiles para responder.
+Reemplace los campos entre corchetes y ajuste las peticiones a lo que ocurrió.
 
-No firme paz y salvo ni acepte una "devolución parcial" sin entender si con eso cierra el caso. Si le ofrecen una parte, pida por escrito que le aclaren si es un acuerdo total.
+> Señores [nombre del banco]
+> **Asunto:** Reclamación por [operación no autorizada / inducida por engaño / crédito suplantado] — producto [tipo y últimos 4 dígitos]
+>
+> Yo, [nombre], con cédula [número], titular del producto [tipo y últimos dígitos], presento reclamación:
+>
+> **1. Hechos.** El [fecha], a las [hora], [canal: llamada, SMS, correo, enlace, app o cajero]. [Narre lo ocurrido sin calificarse: "recibí una llamada que suplantó al banco y a las 9:51 dicté el código que me llegó"]. Se realizó [débito, transferencia o compra] por [$valor] a [cuenta o llave destino, si la conoce], número de operación [si lo tiene].
+>
+> **2. Solicitud principal.** Solicito la reversión de la operación y la revisión de los controles de seguridad aplicados. [Si fue un crédito o producto que no pidió: solicito la suspensión inmediata del cobro conforme al artículo 8 de la Ley 2573 de 2026 y que se me comunique el término para denunciar.]
+>
+> **3. Peticiones con base en la Ley 1328 de 2009, artículo 7** [Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=36841): copia de los comprobantes y soportes de la operación (literal g); constancia del estado y condiciones del producto a la fecha [fecha] (literal j); explicación de los medios y controles de seguridad aplicados (literal q); y colaboración con las autoridades en la obtención de pruebas (literal r). Como petición de prueba, solicito también los registros de autenticación de la operación: fecha, hora, canal, dispositivo e IP si los registra la entidad.
+>
+> **4. Anexos.** [Extracto, pantallazos, constancia de bloqueo, denuncia o número de noticia criminal, certificación del operador si aplica].
+>
+> **5. Notificaciones.** Solicito respuesta escrita a [correo] o [dirección] y el número de radicado.
+>
+> [Nombre], [documento], [fecha]
 
-Si el caso es un crédito abierto a su nombre que nunca pidió, pida además copia de los documentos con los que aprobaron el producto.
+### Qué pedir con base legal
+
+La Ley 1328 de 2009, artículo 7, fija obligaciones de la entidad [Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=36841): soportes de la operación por cualquier canal de la entidad (literal g); constancia del estado y condiciones del producto a una fecha (literal j); medios electrónicos y controles idóneos para brindar eficiente seguridad a las transacciones (literal q); y colaboración con las autoridades en la obtención de pruebas, incluso en fraudes con tarjetas o transacciones electrónicas o telefónicas (literal r). Los registros de autenticación, IP o dispositivo no son texto literal del artículo: pídalos como petición de prueba, junto con la explicación de controles del literal q. Además, la ley prohíbe que una cláusula del contrato o una práctica inviertan la carga de la prueba en su perjuicio en casos de fraude (artículos 11, literal b, y 12, literal c) [Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=36841); eso no significa que todo fraude se reembolse.
+
+### Dónde radicar y qué esperar
+
+En Bancolombia el dominio oficial es `bancol.co` y publica el WhatsApp 300 887 6817 y el correo correosospechoso@bancolombia.com.co para reportar mensajes sospechosos [Bancolombia](https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/que-hacer-en-caso-de-fraude-bancario). Radique por el canal oficial de su entidad en la app o el sitio web, no por el enlace ni el número que le escribió. Pida radicado y guarde el PDF.
+
+El banco tiene 15 días hábiles para responder [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/). Si la respuesta es parcial o tardía, pida que aclaren qué operaciones cubre y si cierra el caso. No firme paz y salvo ni acepte una "devolución parcial" sin entender si cierra el caso. En crédito o producto que no pidió, pida copia de los documentos de aprobación.
 
 ---
 
 <!-- type: body-data -->
-## Qué decir según la modalidad
+## Qué decir en el escrito según la modalidad
 
-No es lo mismo un débito PSE que un crédito suplantado.
+Cuente los hechos con fecha, hora, canal y valor, sin calificarse y sin afirmar algo que no ocurrió.
 
-- **Débito PSE o envío a Nequi, Daviplata o Bre-B:** describa el débito no autorizado, la hora, el valor y la llave destino. Pida reversión y trazabilidad. Guarde el comprobante.
-- **Vishing o phishing con su clave:** indique que la página era falsa. Pregunte qué factor de seguridad se usó y si el banco alertó sobre el ingreso desde otro dispositivo.
-- **SIM swapping:** explique la hora en que quedó sin señal y que los códigos llegaron a un duplicado. Anexe la certificación del operador si la tiene.
-- **Cambiazo:** describa el cajero, la hora, quién se acercó y que la tarjeta usada después no es la suya. Pida las imágenes de cámaras si aplica.
-- **Crédito suplantado:** aplica la Ley 2573. Vea [Ley 2573 si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga).
+| Modalidad | Qué narrar y pedir | Qué evitar |
+|---|---|---|
+| Vishing, phishing o smishing con clave o código | Fecha, hora, número o remitente y enlace. Ejemplo: "Recibí una llamada que suplantó al banco y a las 9:51 dicté el código que me llegó". Pida controles y registros. | "No autoricé" si usted mismo digitó o dictó el código; "me descuidé". |
+| Pharming | Página falsa que abrió, datos que ingresó y hora. Pida revisión de controles. | Acusarse de negligencia. |
+| Cambiazo en cajero o mensajero | Cajero, hora, quién se acercó y tarjeta usada. Pida imágenes o registros si aplica. | Inventar detalles. |
+| SIM swapping | Hora en que quedó sin señal, códigos a un duplicado y certificación del operador. Pida trazabilidad. | "No dicté códigos" si sí ocurrió. |
+| Débito PSE, billetera digital o llave Bre-B | Operación no autorizada o no reconocida, hora, valor y llave o cuenta destino. Pida reversión y trazabilidad. | Decir "me robaron" sin datos. |
+| Crédito o producto suplantado | Remita a la Ley 2573 (artículos 8 y 9). | Tratarlo como un débito común. |
 
-En todos los casos use la frase "operación no autorizada por suplantación". No escriba "yo presté la clave".
+Separe dos supuestos:
+
+- **Operación no autorizada:** usted no hizo la operación (SIM swapping, acceso no autorizado o cambiazo). Puede decir "no autoricé esa operación" y pedir reversión y registros.
+- **Operación inducida por engaño:** usted digitó la clave o dictó el código tras una llamada, mensaje o página falsa. Narre el hecho tal cual y pida revisión de controles y reversión. No escriba "la operación no fue autorizada por mí" si su relato dice que digitó el código: esa contradicción debilita el expediente.
 
 ---
 
 <!-- type: body-explanation -->
-## Denuncia en Fiscalía: hágala pronto y bien tipificada
+## Denuncia: cómo hacer que sirva de prueba
 
-La Fiscalía investiga el delito. El banco y la Superfinanciera le van a pedir la denuncia como prueba.
+La Superintendencia recomienda presentar la denuncia ante la Policía Nacional (CAI Virtual) o la Fiscalía y guardar las evidencias como prueba [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/). No reemplaza el reclamo escrito al banco.
 
-- **Dónde:** Fiscalía General o Policía Nacional, por ADenunciar en línea o de forma presencial.
-- **Cómo tipificar:** pida que conste como falsedad personal o hurto por medios informáticos, no solo como hurto.
-- **Qué llevar:** radicado del banco, extracto, pantallazos, enlace, número que llamó y certificación del operador si hubo SIM swapping.
-- **Qué le entregan:** el SPOA o número de noticia criminal. Guárdelo.
-
-Haga la denuncia lo antes posible, idealmente dentro de las primeras 24 horas. Si pasan semanas, el banco puede alegar que no hubo inmediatez.
+- **Dónde:** en el [CAI Virtual de la Policía Nacional](https://caivirtual.policia.gov.co/) o en la [Fiscalía General de la Nación](https://www.fiscalia.gov.co/). También puede usar ADenunciar si su canal lo permite.
+- **Cómo describirla:** fecha, hora, canal y valor, sin calificarse. Denuncie pronto y guarde el comprobante. En crédito suplantado, la Ley 2573 alude a denuncia por falsedad personal y conexos dentro de los 20 días hábiles que comunique la entidad (artículo 8 y parágrafo 1).
+- **Qué llevar y guardar:** radicado del banco, extracto con número de operación, pantallazos, enlace o número que lo contactó, certificación del operador si hubo SIM swapping y número de noticia criminal o SPOA con su fecha.
 
 ---
 
 <!-- type: body-how-to -->
 ## Cuándo y cómo ir a la Superfinanciera
 
-La ruta que seguimos es esta: reclamación escrita al banco y, si el banco niega o no responde en 15 días hábiles, demanda ante la Superintendencia Financiera. La queja ante la Superfinanciera no obliga al banco ni es un paso obligatorio; si la menciona, aclare eso [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/).
+La ruta SK en fraude bancario es: **bloqueo inmediato → denuncia → reclamación escrita al banco → si niega o no responde en 15 días hábiles, demanda ante la Superintendencia Financiera**. La queja ante la Superfinanciera no obliga al banco ni es un paso previo obligatorio [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/).
 
-Para presentar la demanda [ABC de la demanda SFC](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/):
+Para presentar la demanda [ABC de la demanda de la Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/):
 
-- Haber reclamado primero al banco y esperar 15 días hábiles o recibir una respuesta desfavorable.
-- Presentar la demanda con los hechos ordenados por fecha, las pretensiones y las pruebas: reclamo, respuesta, denuncia y extractos.
-- Si el asunto es menor a 40 SMLMV, no necesita abogado. Entre 40 y 150 SMLMV, y por encima de 150, sí necesita abogado.
+- Haber reclamado primero al banco y esperar 15 días hábiles o recibir respuesta desfavorable.
+- Presentar hechos ordenados por fecha, pretensiones y pruebas: reclamo, respuesta, denuncia y extractos.
+- Si el asunto es menor a 40 SMLMV, no necesita abogado. Entre 40 y 150 SMLMV, y por encima de 150 SMLMV, sí necesita abogado.
+- Radicar en [smart.superfinanciera.gov.co](https://smart.superfinanciera.gov.co/), por correo a jurisdiccionales@superfinanciera.gov.co o en la Calle 7 #4-49 de Bogotá. Recibirá un SMS con número de radicado de 10 dígitos. Si la inadmiten, tendrá 5 días hábiles para corregir.
 
-Radique en smart.superfinanciera.gov.co, por correo a jurisdiccionales@superfinanciera.gov.co o en la Calle 7 #4-49 de Bogotá. Recibirá un SMS con un radicado de 10 dígitos para seguir el proceso. Si la inadmiten, tendrá 5 días hábiles para corregir.
+El paso a paso para armar la demanda está en [demanda por fraude bancario ante la SFC](/blog/demanda-fraude-financiero-banco).
 
 ---
 
 <!-- type: body-data -->
-## Qué pruebas guardar
+## Frases que debilitan el reclamo (y cómo reformularlas sin cambiar los hechos)
 
-Guárdelas en una carpeta con fecha:
+No se trata de ocultar lo que pasó, sino de narrarlo con precisión. La línea SK es **contar los hechos, no calificarse**.
 
-- Pantallazo del SMS o correo, con remitente y enlace completo
-- Extracto donde se ve el débito y la cuenta destino
-- Radicado del banco y su respuesta
-- Denuncia con su SPOA
-- Certificación del operador si hubo SIM swapping
-- Foto del cajero y hora, si fue cambiazo
+| Frase que debilita | Cómo reformularla sin cambiar los hechos |
+|---|---|
+| "Entregué la clave voluntariamente" | "Recibí una comunicación que suplantó al banco y a las 9:51 dicté el código que me llegó. Solicito revisión de controles y reversión". |
+| "Me descuidé" o "me confié" | Describa el canal, la hora y lo que le pidieron, sin juicios sobre su conducta. |
+| "Acepto la devolución parcial y desisto" | "Solicito la reversión total de la operación no autorizada o no reconocida. Si ofrecen pago parcial, pido que me aclaren por escrito si cierra el caso". |
+| "La operación no fue autorizada por mí" cuando usted digitó el código | "Fui inducido mediante suplantación a dictar el código. Solicito revisión de controles y reversión". |
+| "Me robaron" sin datos | Fecha, hora, canal, valor, número de operación y destino si lo conoce. |
 
-Frases que debilitan el caso, y cómo cambiarlas:
-
-- "Entregué mi clave voluntariamente" → "Recibí una comunicación que suplantaba al banco y se hizo una operación que no autoricé".
-- "Acepto la devolución parcial y desisto" → "Solicito la reversión total de la operación no autorizada".
-- "Autoricé la transacción sin darme cuenta" → "La operación no fue autorizada por mí. Solicito los registros de validación".
+Tampoco afirme algo que no ocurrió ni cambie su relato entre la llamada al banco, el escrito y la denuncia.
 
 ---
 
 <!-- type: body-comparison -->
-## ¿Reclamo tradicional o Ley 2573?
+## ¿Reclamo tradicional o Ley 2573 de 2026?
 
-No todo fraude es Ley 2573.
+La Ley 2573 de 2026 tiene dos ramas diferentes [Ley 2573 de 2026 - Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=193210):
 
-- **Reclamo tradicional** (este artículo): le vaciaron la cuenta, le hicieron compras o le debitaron por PSE. Pide reversión y, si no hay solución, va a la Superfinanciera.
-- **Ley 2573** (rige desde el 19 de noviembre de 2026; el Art. 5 par. 2 ya está vigente desde el 19 de mayo de 2026): le abrieron un crédito o producto a su nombre que usted no pidió. Ahí se pide la suspensión inmediata del cobro, la corrección en Datacrédito y la denuncia dentro de los 20 días hábiles. Vea [Ley 2573 si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga).
+- **Crédito o producto a su nombre que usted no pidió (artículos 8 y 9).** Rige desde el 19 de noviembre de 2026 (artículo 13). Al ser informada, la entidad suspende de inmediato el cobro con intereses y gastos (artículo 8). Si la justicia confirma la suplantación, hay exoneración del cobro y del reporte (artículo 9). La entidad debe comunicarle que tiene 20 días hábiles, desde que le comunica el término, para denunciar ante la Fiscalía por falsedad personal y conexos y aportar soportes (artículo 8 y parágrafo 1). Responde en 10 días hábiles desde la radicación (artículo 5, numeral 4).
+- **Dinero sacado de su cuenta por fallas en los protocolos del banco (artículo 5, parágrafo 2).** Vigente desde el 19 de mayo de 2026 (artículo 13). Exige verificar el incumplimiento de protocolos y que el titular haya pedido la corrección como víctima. Si se cumplen, la entidad debe devolver el dinero o eliminar la deuda, sin congelar fondos ni esperar autorización del titular de la cuenta receptora. No es automático.
 
-Si le pasó un débito, use este flujo. Si además le reportaron un crédito que no pidió, use el otro. Cuando ocurren las dos cosas, presente dos radicados separados.
+Si le pasó un débito, use este reclamo. Si además le reportaron un crédito que no pidió, tramite ambos con radicados separados. Detalle en [Ley 2573 de 2026: si es fraude no se paga](/blog/ley-2573-si-es-fraude-no-se-paga) y, para crédito suplantado, en el [Modelo de derecho de petición Ley 2573](/blog/modelo-derecho-peticion-ley-2573).
 
 ---
 
 <!-- type: body-explanation -->
-## Errores que hacen perder el caso
+## Errores que debilitan el reclamo
 
 - Reclamar solo de palabra y no por escrito.
-- No pedir el radicado ni guardar la respuesta.
-- Dejar pasar los 15 días sin decidir el siguiente paso.
-- Denunciar solo como hurto y no como falsedad personal o suplantación.
+- No pedir radicado ni guardar la respuesta.
+- Contradecirse entre relato, escrito y denuncia.
+- Dejar pasar los 15 días hábiles sin decidir el siguiente paso.
 - Aceptar una devolución parcial sin saber si cierra el caso.
 
 ---
@@ -181,27 +180,26 @@ Si le pasó un débito, use este flujo. Si además le reportaron un crédito que
 <!-- type: faq -->
 ## Preguntas frecuentes
 
-**¿Cuánto tarda el banco en responder?** La ley le da 15 días hábiles a la entidad para responder su reclamo. Si no responde o niega, puede ir a la Superfinanciera.
+**¿Cuánto tarda el banco en responder?** 15 días hábiles [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/). Si no responde o niega, puede evaluar la demanda.
 
-**¿Necesito abogado para demandar en la Superfinanciera?** Si el asunto es menor a 40 SMLMV, no. Entre 40 y 150 SMLMV, o más, sí.
+**¿Necesito abogado?** Para reclamar al banco, no. Para demandar ante la Superfinanciera, no si el asunto es menor a 40 SMLMV; entre 40 y 150 SMLMV, y por encima de 150, sí [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10104080/consumidor-financierofunciones-jurisdiccionales-abc-para-poner-una-demandaque-debe-hacerque-debe-hacer-problemas-contractuales-con-entidades-vigiladas-10104080/).
 
-**¿Bancolombia, Nequi o Davivienda me pueden pedir la clave por un enlace?** No. Bancolombia indica que su dominio oficial es `bancol.co` y que no pide claves por SMS, correo ni llamada [Bancolombia](https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/que-hacer-en-caso-de-fraude-bancario).
+**¿Cómo pido los registros de la operación y los controles?** Incluya la petición en el escrito. El artículo 7, literal q, de la Ley 1328 de 2009 es el deber de controles idóneos; pida la explicación de controles y, como prueba, los registros de autenticación [Función Pública](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=36841).
 
-**¿Qué hago si me quedé sin señal y me vaciaron?** Es señal de SIM swapping. Llame al operador desde otro teléfono, avise al banco y denuncie. Active el PIN de la SIM y pase el doble factor a la app, no al SMS [El Universal](https://www.eluniversal.com.co/colombia/2025/08/13/sim-swapping-en-colombia-asi-duplican-tu-tarjeta-sim-para-robar-tu-dinero-en-minutos/).
+**¿Y si ya dicté el código o entregué la clave?** No necesariamente pierde el caso. Cuente los hechos sin calificarse y pida revisión de controles y reversión. No afirme "no autoricé" si usted mismo digitó o dictó el código. La devolución no es automática: la responsabilidad se analiza caso por caso.
 
-**¿Puedo ir directo a la Superfinanciera?** No. Primero debe reclamar al banco y esperar 15 días hábiles o una respuesta desfavorable.
+**¿Puedo ir directo a la Superfinanciera?** Para demandar, no: primero debe reclamar al banco y esperar 15 días hábiles o recibir respuesta desfavorable. La queja puede presentarla directamente, pero no obliga al banco ni es requisito previo [Superfinanciera](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/).
+
+**¿Sirve la queja ante la Superfinanciera?** No obliga al banco ni reemplaza la demanda; sirve para reportar la conducta de la entidad.
 
 ---
 
 <!-- type: conclusion -->
 ## Qué hacer hoy mismo
 
-Si le pasó hoy, siga este orden:
+1. Si aún no ha bloqueado, bloquee el producto por el canal oficial y guarde la constancia.
+2. Radique el reclamo escrito con el modelo de este artículo. Pida radicado, guarde el PDF y solicite las peticiones del artículo 7, literales g, j, q y r, de la Ley 1328 de 2009.
+3. Denuncie ante la Policía (CAI Virtual) o la Fiscalía y guarde el SPOA.
+4. Si en 15 días hábiles no responden o le niegan la reversión, evalúe la demanda ante la Superfinanciera. Si el asunto es menor a 40 SMLMV, no necesita abogado.
 
-1. Bloquee y radique el reclamo escrito en el banco. Pida el número de radicado y los registros de autenticación.
-2. Denuncie en ADenunciar o en la Fiscalía y guarde el SPOA.
-3. Si a los 15 días hábiles no le responden o le niegan la reversión, presente la demanda ante la Superfinanciera.
-
-En SK Soluciones revisamos su extracto, su radicado y su denuncia, y le decimos con honestidad si su caso va por reclamo tradicional o por Ley 2573.
-
-¿Le pasó por vishing, phishing, cambiazo, SIM swapping o PSE? Cuéntenos por [asesoría inicial](/landing/asesoria-inicial#consulta) qué canal usaron, con qué banco, cuánto le debitaron y qué le respondió el banco. Si su caso es un crédito que nunca pidió, empiece por [Ley 2573](/blog/ley-2573-si-es-fraude-no-se-paga).
+**Cuéntenos su caso por escrito. Lo revisamos y le decimos con honestidad si tiene camino.** Escríbanos en [asesoría inicial](/landing/asesoria-inicial#consulta) e indique qué canal usaron, con qué banco, cuánto le debitaron y qué le respondió el banco.
