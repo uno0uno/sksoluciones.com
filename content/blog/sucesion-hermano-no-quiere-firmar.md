@@ -1,11 +1,11 @@
 ---
-title: Mi hermano no quiere firmar la sucesión: qué hacer en Colombia sin bloquear la herencia
+title: "Qué pasa si un heredero no quiere firmar la sucesión [2026]"
 date: 2026-10-14
-description: Tu hermano no quiere firmar la sucesión: qué pasa, cómo desbloquearla por vía judicial, cuánto tarda y qué documentos necesitas en Colombia.
+description: "Qué pasa si un heredero no quiere firmar la sucesión: la notaría se bloquea, pero el juez reparte igual. Pasos, plazos, documentos y costos en Colombia."
 slug: sucesion-hermano-no-quiere-firmar
 cover: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/sucesion-hermano-no-quiere-firmar/sucesion-bloqueada-v2-cover-1200x630.webp
 thumbnail: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/sucesion-hermano-no-quiere-firmar/sucesion-bloqueada-v2-thumb-600x315.webp
-coverAlt: Hermanos revisando documentos de sucesión bloqueada
+coverAlt: Hermanos revisando documentos de una sucesión bloqueada porque un heredero no quiere firmar
 tags: Sucesión, Herencia, Notaría, Juzgado de Familia, Partición
 author: Carlos Salamanca
 ---
@@ -35,13 +35,13 @@ En este artículo encontrará:
 ---
 
 <!-- type: body-explanation -->
-## ¿Puede un hermano bloquear la sucesión si no firma?
+## ¿Qué pasa si un heredero no quiere firmar la sucesión?
 
-No. La ley protege el derecho a heredar por encima de la voluntad de uno solo. Si hay testamento, se reparte según el testamento. Si no lo hay, se reparte por ley entre los herederos del mismo orden.
+No bloquea la herencia para siempre. La ley protege el derecho a heredar por encima de la voluntad de uno solo. Si hay testamento, se reparte según el testamento. Si no lo hay, se reparte por ley entre los herederos del mismo orden. Lo único que se cae es la vía notarial; el caso pasa a un juez.
 
-Lo que sí se bloquea es la vía notarial. La sucesión por escritura pública exige que todos los herederos firmen la partición. Si uno no firma, la notaría no puede tramitarla y el caso pasa a un juez [El País](https://www.elpais.com.co/colombia/que-pasa-cuando-un-heredero-no-quiere-firmar-la-sucesion-esto-dice-la-ley-3010.html).
+La sucesión por escritura pública exige que todos los herederos firmen la partición. Si uno no firma, la notaría no puede tramitarla y el caso pasa a un juez [El País](https://www.elpais.com.co/colombia/que-pasa-cuando-un-heredero-no-quiere-firmar-la-sucesion-esto-dice-la-ley-3010.html).
 
-La vía judicial es el desbloqueo. Cualquier heredero puede pedir la apertura de la sucesión aunque los demás no firmen [CGP art. 488]. El juez cita a todos los interesados, ordena inventarios y avalúos, designa partidor y adjudica. Nadie se queda con la casa por no firmar.
+La vía judicial es el desbloqueo. Cualquier heredero puede pedir la apertura de la sucesión aunque los demás no firmen [CGP art. 488](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425). El juez cita a todos los interesados, ordena inventarios y avalúos, designa partidor y adjudica. Nadie se queda con la casa por no firmar.
 
 ---
 
@@ -72,7 +72,7 @@ No necesita que su hermano quiera firmar. Necesita los papeles en orden.
 
 **3. Intente una conciliación.** No es obligatoria para la sucesión, pero deja constancia de que buscó acuerdo. Si no hay acuerdo, el acta de no acuerdo sirve para la demanda.
 
-**4. Presente la demanda ante el juez del último domicilio del causante.** Según la cuantía, va al juez de familia (mayor cuantía) o al civil municipal (menor o mínima) [MinJusticia](https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-hacer-cuando-no-estamos-de-acuerdo-con-mis-hermanos-otros-familiares-o-demas-herederos-al-momento-de-una-herencia-o-s.aspx). El juez abre la sucesión, cita a los herederos, ordena embargo y secuestro si hace falta y nombra partidor.
+**4. Presente la demanda ante el juez del último domicilio del causante.** Según la cuantía, va al juez de familia (mayor cuantía) o al civil municipal (menor o mínima) [MinJusticia](https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1l-es-el-tr%C3%A1mite-de-una-sucesi%C3%B3n-intestada.aspx). El juez abre la sucesión, cita a los herederos, ordena embargo y secuestro si hace falta y nombra partidor.
 
 **5. El partidor reparte.** Con los inventarios aprobados, el partidor adjudica según la ley o el testamento. La sentencia es el título con el que se registra en la Oficina de Registro de Instrumentos Públicos.
 
