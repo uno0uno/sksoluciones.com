@@ -1,0 +1,52 @@
+issue: 21
+title: "fix(seo): purge legacy Waro Labs env values from SK payload and pages"
+repo: sksoluciones.com
+repo_remote: uno0uno/sksoluciones.com
+cwd: /Users/saifer/Documents/ANDERSON/WEBS/WORKTREES/wr-21-env-cleanup-sksoluciones.com
+stack: nuxt
+branch: wr-21-env-cleanup
+worktree: /Users/saifer/Documents/ANDERSON/WEBS/WORKTREES/wr-21-env-cleanup-sksoluciones.com
+
+paths:
+  - nuxt.config.ts
+  - .env.example
+  - pages/politicas-privacidad.vue
+  - pages/verification-success.vue
+  - pages/verification-failed.vue
+  - pages/sitemap.xml.vue (deleted)
+  - components/Commons/TheLogo.vue (deleted)
+
+ac:
+  - "runtimeConfig.public ya no declara organization*/webPage*; el .env heredado de Waro Labs no contamina __NUXT_DATA__"
+  - "0 ocurrencias de waro_labs_logo/warolabs/Waro Labs en los 23 HTML prerenderizados (payload incluido)"
+  - "/politicas-privacidad, verification-success y verification-failed usan SK Soluciones; sin mailto contacto@warolabs.com"
+  - "pages/sitemap.xml.vue y TheLogo.vue eliminados; /sitemap.xml sigue respondiendo XML vía server/routes/sitemap.xml.ts"
+  - "build + prerender OK; sin cambios de contenido/slug/canonical/robots"
+
+out_of_scope:
+  - contenido editorial / refreshes
+  - revisión legal / ficha de Carlos
+  - indexación GSC / Core Web Vitals
+  - deploy a producción
+  - edición del archivo .env de producción (se documenta en PR)
+
+hints:
+  entry: "nuxt.config.ts runtimeConfig.public; pages/politicas-privacidad.vue; pages/verification-*.vue; pages/sitemap.xml.vue; components/Commons/TheLogo.vue"
+  pattern: "Organization/WebPage SK ya viven en utils/skOrganization.ts; usar nameSite de runtimeConfig para títulos"
+  tests: "npm run build + grep de waro en .output/public/**/*.html + arranque local curl /sitemap.xml y /politicas-privacidad"
+  lessons: "AGENTS.md:18 (blog) y revisión PR #20: payload __NUXT_DATA__ heredaba Waro Labs por claves runtimeConfig"
+
+lessons_checked:
+  - query: "PR #20 review Waro Labs env payload"
+    hit: true
+    reused: "Issue #21 AC y hallazgos de wr-review PR #20"
+
+risk:
+  sensitive: false
+  areas: []
+
+skip:
+  audits: []
+
+next:
+  after_pr: "wr-review; merge solo tras APPROVE y luego deploy"
