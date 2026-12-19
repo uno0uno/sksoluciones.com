@@ -6,7 +6,7 @@ status: draft
 date_drafted: 2026-11-25
 date_refreshed: 2026-12-19
 content_type: guide
-people_first_score: 9.0
+people_first_score: 9.2
 slug: sucesion-hermano-no-quiere-firmar
 cover: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/sucesion-hermano-no-quiere-firmar/sucesion-bloqueada-v2-cover-1200x630.webp
 thumbnail: https://pub-bc8bb06ab87643fb88805fdddf1cab70.r2.dev/blog/sucesion-hermano-no-quiere-firmar/sucesion-bloqueada-v2-thumb-600x315.webp
@@ -31,7 +31,7 @@ sources_used:
 
 <!-- type: intro -->
 
-Ejemplo: un grupo de herederos no logra vender porque uno de ellos vive en un inmueble de la sucesión y no firma. Los demás llevan meses sin poder disponer de los bienes.
+Caso ilustrativo: los datos son ficticios. Un grupo de herederos no logra vender porque uno de ellos vive en un inmueble de la sucesión y no firma. Los demás llevan meses sin poder disponer de los bienes.
 
 Cuando un hermano no quiere firmar, la pregunta de fondo es si la familia queda atrapada. La respuesta corta es no: sin firma no hay notaría, pero sí hay juzgado. Y el juez no le pide que convenza a su hermano; le pide que el proceso esté bien documentado.
 
@@ -47,7 +47,7 @@ En este artículo encontrará:
 <!-- type: body-explanation -->
 ## ¿Qué pasa si un heredero no quiere firmar la sucesión?
 
-No bloquea la herencia para siempre. La ley protege el derecho a heredar por encima de la voluntad de uno solo. Si hay testamento, se reparte según el testamento. Si no lo hay, se reparte por ley entre los herederos del mismo orden. Lo único que se cae es la vía notarial; el caso pasa a un juez.
+Un heredero no puede bloquear la herencia para siempre. La ley protege el derecho a heredar por encima de la voluntad de uno solo. Si hay testamento, se reparte según el testamento. Si no lo hay, se reparte por ley entre los herederos del mismo orden. Lo único que se cae es la vía notarial; el caso pasa a un juez.
 
 La sucesión por escritura pública exige que todos los herederos firmen la partición. Si uno no firma, la notaría no puede tramitarla y el caso pasa a un juez [El País](https://www.elpais.com.co/colombia/que-pasa-cuando-un-heredero-no-quiere-firmar-la-sucesion-esto-dice-la-ley-3010.html).
 
@@ -82,11 +82,11 @@ No necesita que su hermano quiera firmar. Necesita los papeles en orden.
 
 **3. Intente una conciliación.** No es obligatoria para la sucesión, pero deja constancia de que buscó acuerdo. Si no hay acuerdo, el acta de no acuerdo sirve para la demanda.
 
-**4. Presente la demanda ante el juez del último domicilio del causante.** Según la cuantía, va al juez de familia (mayor cuantía) o al civil municipal (menor o mínima) [MinJusticia](https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1l-es-el-tr%C3%A1mite-de-una-sucesi%C3%B3n-intestada.aspx). El juez abre la sucesión, cita a los herederos, ordena embargo y secuestro si hace falta y nombra partidor.
+**4. Presente la demanda ante el juez del último domicilio del causante.** Según la cuantía, va al juez de familia (mayor cuantía) o al civil municipal (menor o mínima) [MinJusticia](https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1l-es-el-tr%C3%A1mite-de-una-sucesi%C3%B3n-intestada.aspx). El juez abre la sucesión, notifica a los herederos conocidos, emplaza a los demás que se crean con derecho a intervenir, ordena embargo y secuestro si hace falta y nombra partidor ([CGP art. 490](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425)).
 
 **5. El partidor reparte.** Con los inventarios aprobados, el partidor adjudica según la ley o el testamento. La sentencia es el título con el que se registra en la Oficina de Registro de Instrumentos Públicos.
 
-Si su hermano vive en el exterior, puede dar poder apostillado y participar en las audiencias virtuales. Si no aparece, el juez lo emplaza y, si no comparece, le nombra curador ad litem para que el proceso siga.
+Si su hermano vive en el exterior, puede dar poder apostillado y participar en las audiencias virtuales. Si no aparece, el juez lo emplaza y, si no comparece, le nombra un curador para que el proceso siga ([CGP art. 492](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425)).
 
 ---
 
@@ -95,7 +95,7 @@ Si su hermano vive en el exterior, puede dar poder apostillado y participar en l
 
 Vivir en la casa no da propiedad por sí solo. Mientras no haya partición, todos son comuneros y deben respetar el derecho de los demás. Si se niega a salir o a vender, el juez puede ordenar la venta y repartir el producto.
 
-Un heredero que quiera quedarse con el bien puede intentar una prescripción adquisitiva. Es muy difícil: tendría que demostrar posesión como dueño único, pública y desconociendo a los demás herederos, durante años. Esperar sin iniciar la sucesión no le da esa posesión [Corte Suprema de Justicia].
+Un heredero que quiera quedarse con el bien puede intentar una prescripción adquisitiva. Es muy difícil: tendría que demostrar posesión como dueño único, pública y desconociendo a los demás herederos, durante años. Esperar sin iniciar la sucesión no le da esa posesión. Fuente: **jurisprudencia de la Corte Suprema de Justicia**.
 
 Si vendió un bien sin firma de todos, la venta no obliga a la masa herencial, y los demás herederos pueden reclamar. El comprador de buena fe puede quedar en un pleito largo. Por eso, si ve un aviso de venta del inmueble sin su firma, pida una medida cautelar de embargo y secuestro al radicar la demanda.
 
@@ -106,9 +106,9 @@ Si vendió un bien sin firma de todos, la venta no obliga a la masa herencial, y
 
 Nadie puede prometerle un plazo exacto en un juzgado o una notaría. Depende del despacho, de la carga de trabajo, de si hay avalúos en disputa y de si aparece algún heredero que deba ser emplazado. Pida a su abogado un estimado por escrito antes de firmar cualquier poder.
 
-En la notaría se pagan los derechos notariales, los de registro y el abogado. En lo judicial se suman los honorarios del abogado, el perito avaluador, el curador ad litem si hay emplazado y el secuestre si hay embargo. Pida los costos por escrito antes de firmar el poder.
+En la notaría se pagan los derechos notariales, los de registro y el abogado. En lo judicial se suman los honorarios del abogado, el perito avaluador, el curador si hay emplazado y el secuestre si hay embargo. Los honorarios profesionales no son una tarifa pública ni un porcentaje fijo de la herencia: pida una propuesta por escrito que separe honorarios de cobros oficiales y gastos de terceros.
 
-La petición de herencia prescribe a los 10 años contra quien ocupa el bien como heredero. Ese plazo no es para abrir la sucesión. Mientras no haya partición, los bienes siguen bloqueados: no se puede vender ni hipotecar la casa sin la firma de todos o una sentencia.
+La petición de herencia prescribe a los 10 años contra quien ocupa el bien como heredero. Ese plazo no es para abrir la sucesión. Mientras no haya partición, los bienes siguen bloqueados: la casa no se vende ni se hipoteca de forma directa sin la firma de todos o una sentencia. Lo que sí puede hacerse antes de la partición es ceder los derechos herenciales, asumiendo quien compra que entra a la sucesión.
 
 ---
 
@@ -167,7 +167,7 @@ Un papel firmado en casa no reparte bienes. Si el notario lo advierte, o si los 
 
 **¿Necesito abogado si mi hermano no firma?** En la notaría, sí, salvo mínima cuantía. En lo judicial, sin abogado solo puede ir en mínima cuantía, hasta 40 SMLMV.
 
-**¿Qué pasa si no sé dónde vive mi hermano?** El juez ordena el emplazamiento. Si no aparece, nombra un curador ad litem y el proceso sigue.
+**¿Qué pasa si no sé dónde vive mi hermano?** El juez ordena el emplazamiento. Si no aparece, nombra un curador para que el proceso siga.
 
 **¿Puedo vender mi parte sin firma de los demás?** Puede ceder sus derechos herenciales, pero quien compra entra a la sucesión. No se lleva la casa.
 
@@ -188,4 +188,4 @@ Si su hermano no quiere firmar, no espere otro año.
 2. Intente una conciliación y guarde el acta de no acuerdo.
 3. Presente la demanda de sucesión. Con la sentencia se registra y luego se vende o se adjudica.
 
-En SK Soluciones revisamos su inventario y su parentesco en la primera consulta, y le decimos si le alcanza la notaría o si debe desbloquear por juzgado. Lleve fotos del inmueble, paz y salvos y el avalúo previo. Cuéntenos por [asesoría inicial](/landing/asesoria-inicial#consulta) quién falleció, cuántos heredan, qué bienes hay y quién no quiere firmar. Si la casa quedó a nombre de uno solo tras una separación, revise [unión marital de hecho](/blog/union-marital-de-hecho-declaracion).
+En SK Soluciones revisamos su inventario y su parentesco, y le decimos con honestidad si le alcanza la notaría o si debe desbloquear por juzgado. Lleve fotos del inmueble, paz y salvos y el avalúo previo. Cuéntenos por [asesoría inicial](/landing/asesoria-inicial#consulta) quién falleció, cuántos heredan, qué bienes hay y quién no quiere firmar. Si la casa quedó a nombre de uno solo tras una separación, revise [unión marital de hecho](/blog/union-marital-de-hecho-declaracion).
