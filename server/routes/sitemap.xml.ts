@@ -29,7 +29,7 @@ function blogEntriesFromDisk() {
         if (!slug) {
           throw new Error(`Blog sitemap entry missing slug: ${name}`)
         }
-        return { slug, date: meta.date || '' }
+        return { slug, date: meta.date || '', updated: /^\d{4}-\d{2}-\d{2}$/.test(meta.updated || '') ? meta.updated : '' }
       })
     return entries
   } catch {
@@ -49,7 +49,7 @@ export default defineEventHandler((event) => {
     { loc: '/politicas-privacidad', lastmod: today, changefreq: 'yearly', priority: '0.4' },
     ...blogEntriesFromDisk().map((post) => ({
       loc: `/blog/${post.slug}`,
-      lastmod: post.date || today,
+      lastmod: post.updated || post.date || today,
       changefreq: 'monthly',
       priority: '0.7',
     })),

@@ -10,6 +10,7 @@ export type BlogPostMeta = {
   coverAlt?: string
   tags?: string
   author?: string
+  updated?: string
 }
 
 export type BlogPost = BlogPostMeta & {
@@ -51,6 +52,7 @@ function parseFrontmatter(raw: string): { meta: BlogPostMeta; body: string } {
   const date = meta.date || ''
   const description = meta.description || ''
   const slug = meta.slug || ''
+  const updated = /^\d{4}-\d{2}-\d{2}$/.test(meta.updated || '') ? meta.updated : ''
 
   if (!title || !date || !description || !slug) {
     throw new Error(`Blog post incomplete frontmatter: ${slug || 'unknown'}`)
@@ -62,6 +64,7 @@ function parseFrontmatter(raw: string): { meta: BlogPostMeta; body: string } {
       date,
       description,
       slug,
+      ...(updated ? { updated } : {}),
       ...(meta.cover ? { cover: meta.cover } : {}),
       ...(meta.thumbnail ? { thumbnail: meta.thumbnail } : {}),
       ...(meta.coverAlt ? { coverAlt: meta.coverAlt } : {}),
