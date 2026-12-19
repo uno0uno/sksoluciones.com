@@ -3,16 +3,18 @@ import { CheckCircleIcon } from '@heroicons/vue/24/solid';
 
 const {
   public: {
-    organizationName
+    nameSite
   }
 } = useRuntimeConfig();
+
+const siteName = nameSite || 'SK Soluciones';
 
 definePageMeta({
   layout: 'landing', // Usamos el layout 'landing' para que tenga cabecera y pie de página
 });
 
 useHead({
-  title: `Email Verified Successfully | ${organizationName}`,
+  title: `Email Verified Successfully | ${siteName}`,
   meta: [{ name: 'robots', content: 'noindex, nofollow' }] // Evita que esta página sea indexada por Google
 });
 </script>
@@ -23,7 +25,7 @@ useHead({
       <CheckCircleIcon class="h-24 w-24 text-green-500 mx-auto" />
       <h1 class="text-4xl font-bold mt-4">¡Verificación Exitosa!</h1>
       <p class="text-lg text-gray-600 mt-2">
-        Gracias por confirmar tu dirección de correo. Ya eres parte de la comunidad de . Si no ves nuestros correos,
+        Gracias por confirmar su dirección de correo. Ya es parte de la comunidad de {{ siteName }}. Si no ves nuestros correos,
         revisa también tu carpeta de spam.
       </p>
       <NuxtLink to="/"

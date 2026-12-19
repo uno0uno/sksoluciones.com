@@ -5,17 +5,18 @@ import { computed } from 'vue';
 
 const {
     public: {
-        organizationName
+        nameSite
     }
 } = useRuntimeConfig();
 
+const siteName = nameSite || 'SK Soluciones';
 
 definePageMeta({
   layout: 'landing',
 });
 
 useHead({
-  title: `Email Verification Failed | ${organizationName}`,
+  title: `Email Verification Failed | ${siteName}`,
   meta: [{ name: 'robots', content: 'noindex, nofollow' }]
 });
 

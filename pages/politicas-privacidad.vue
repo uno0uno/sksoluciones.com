@@ -4,17 +4,18 @@ import { useHead } from '#imports';
 
 const {
     public: {
-        organizationName
+        nameSite
     }
 } = useRuntimeConfig();
 
+const siteName = nameSite || 'SK Soluciones';
 
 definePageMeta({
     layout: 'landingv2'
 });
 
 useHead({
-  title: `Política de Privacidad | ${organizationName}`,
+  title: `Política de Privacidad | ${siteName}`,
   meta: [
     { name: 'robots', content: 'noindex, nofollow' }
   ]
@@ -27,7 +28,7 @@ useHead({
     <h1 class="text-4xl font-bold mb-6">Política de Privacidad</h1>
 
     <p>
-      En **{{ organizationName }}**, nos comprometemos a proteger su privacidad. Esta política de privacidad describe cómo recopilamos, utilizamos y protegemos su información personal. Al utilizar nuestros servicios, usted acepta las prácticas descritas en esta política.
+      En **{{ siteName }}**, nos comprometemos a proteger su privacidad. Esta política de privacidad describe cómo recopilamos, utilizamos y protegemos su información personal. Al utilizar nuestros servicios, usted acepta las prácticas descritas en esta política.
     </p>
 
     <h2 class="text-2xl font-semibold mt-8 mb-4">1. Información que Recopilamos</h2>
@@ -88,7 +89,7 @@ useHead({
 
     <h2 class="text-2xl font-semibold mt-8 mb-4">5. Contacto</h2>
     <p>
-      Si tiene alguna pregunta sobre esta política de privacidad o sobre el manejo de sus datos, por favor contáctenos en <a href="mailto:contacto@warolabs.com" class="text-blue-600 hover:underline">contacto@warolabs.com</a>.
+      Si tiene alguna pregunta sobre esta política de privacidad o sobre el manejo de sus datos, por favor utilice los canales de contacto publicados en el sitio.
     </p>
   </div>
 </div>
