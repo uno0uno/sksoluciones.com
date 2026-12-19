@@ -1,55 +1,24 @@
 <script setup>
+import { getSkGlobalGraph } from '~/utils/skOrganization'
 
-const {
-    public: {
-        organizationName,
-        organizationUrl,
-        organizationDescription,
-        organizationLogo,
-        organizationEmail,
-        organizationTelephone,
-        organizationSocials,
-        organizationAddress,
-        organizationSocialLinks,
-        webPageName,
-        webPageDescription,
-        webPageUrl,
-        webPageIsPartOf
-    }
-} = useRuntimeConfig();
+const { public: config } = useRuntimeConfig()
+const route = useRoute()
 
-const combinedSchema = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "name": webPageName,
-      "description": webPageDescription,
-      "url": webPageUrl,
-      "isPartOf": webPageIsPartOf
-    },
-    {
-      "@type": "Organization",
-      "name": organizationName,
-      "url": organizationUrl,
-      "logo": organizationLogo,
-      "description": organizationDescription,
-      "email": organizationEmail,
-      "telephone": organizationTelephone,
-      "sameAs": organizationSocials,
-      "address": organizationAddress
-    }
-  ]
-};
+// El detalle de artículo (/blog/<slug>) emite su propio @graph en la página.
+// El resto de rutas recibe aquí un único schema global de SK Soluciones.
+const shouldEmitGlobalSchema = computed(() => !/^\/blog\/[^/]+\/?$/.test(route.path))
+const globalSchema = computed(() => getSkGlobalGraph(config))
 
-useHead({
-  script: [
-    {
-      type: 'application/ld+json',
-      children: JSON.stringify(combinedSchema)
-    }
-  ]
-});
+useHead(() => ({
+  script: shouldEmitGlobalSchema.value
+    ? [
+        {
+          type: 'application/ld+json',
+          children: JSON.stringify(globalSchema.value),
+        },
+      ]
+    : [],
+}))
 
 const footerLinks = [
   { label: 'Inicio', to: '/#inicio' },

@@ -1,0 +1,53 @@
+issue: 19
+title: "fix(seo): consolidate SK blog JSON-LD, refresh dates and bound title length"
+repo: sksoluciones.com
+repo_remote: uno0uno/sksoluciones.com
+cwd: /Users/saifer/Documents/ANDERSON/WEBS/WORKTREES/wr-19-sk-blog-seo-sksoluciones.com
+stack: nuxt
+branch: wr-19-sk-blog-seo
+worktree: /Users/saifer/Documents/ANDERSON/WEBS/WORKTREES/wr-19-sk-blog-seo-sksoluciones.com
+
+paths:
+  - pages/blog/[slug].vue
+  - components/Commons/TheFooter.vue
+  - components/Commons/TheLogo.vue
+  - utils/blog.ts
+  - utils/skOrganization.ts
+  - server/routes/sitemap.xml.ts
+  - public/images/logo-sk.svg
+
+ac:
+  - "/blog/<slug> emite un solo application/ld+json con Organization SK, WebPage, BlogPosting y BreadcrumbList; sin Waro Labs/waro_labs_logo"
+  - "TheLogo.vue usa /images/logo-sk.svg y no waro_labs_logo.png"
+  - "utils/blog.ts parsea updated opcional; dateModified y sitemap lastmod usan updated || date"
+  - "title de artículos ≤60 chars (sin sufijo si excede); H1 = title del frontmatter"
+  - "sin cambios de slug, canonical, robots ni contenido; build + prerender OK en dos URLs de prueba"
+
+out_of_scope:
+  - contenido editorial / refreshes
+  - revisión legal / ficha de Carlos
+  - indexación GSC / Core Web Vitals
+  - deploy a producción
+  - backfill masivo de updated en artículos
+  - otros usos de organizationName en páginas fuera del blog (p. ej. políticas/verificación)
+
+hints:
+  entry: "pages/blog/[slug].vue useHead/jsonLd; TheFooter.vue useHead; server/routes/sitemap.xml.ts blogEntriesFromDisk"
+  pattern: "utils/skOrganization.ts centraliza Organization SK y descarta valores Waro Labs que siguen en .env"
+  tests: "npm run build + inspección HTML prerender de /blog/ley-2573-si-es-fraude-no-se-paga y /blog/sucesion-bienes-bogota"
+  lessons: "AGENTS.md SSoT SK: JSON-LD en pages/blog/[slug].vue + sitemap lastmod=date; no .agent-memory en SK"
+
+lessons_checked:
+  - query: "AGENTS.md JSON-LD / sitemap"
+    hit: true
+    reused: "AGENTS.md:18 y server/routes/sitemap.xml.ts:52"
+
+risk:
+  sensitive: false
+  areas: []
+
+skip:
+  audits: []
+
+next:
+  after_pr: "wr-review PR; merge solo tras APPROVE"

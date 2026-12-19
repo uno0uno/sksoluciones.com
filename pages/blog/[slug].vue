@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { blogPostImage, getBlogPostBySlug } from '~/utils/blog'
+import { getSkOrganization, getSkSiteUrl } from '~/utils/skOrganization'
 
 definePageMeta({
   layout: 'default',
@@ -39,32 +40,44 @@ const ogImage = computed(() => {
 
 const jsonLd = computed(() => {
   if (!post.value) return null
-  const baseUrl = (config.baseUrl || 'http://localhost:3000').replace(/\/$/, '')
+  const siteUrl = getSkSiteUrl(config)
+  const organization = getSkOrganization(config)
+  const baseUrl = canonicalUrl.value.replace(/\/blog\/[^/]+\/?$/, '')
   const keywords = post.value.tags
     ? post.value.tags.split(',').map((t) => t.trim()).filter(Boolean)
     : undefined
   return {
     '@context': 'https://schema.org',
     '@graph': [
+      organization,
+      {
+        '@type': 'WebPage',
+        '@id': `${canonicalUrl.value}#webpage`,
+        url: canonicalUrl.value,
+        name: post.value.title,
+        description: post.value.description,
+        inLanguage: 'es-CO',
+        isPartOf: {
+          '@type': 'WebSite',
+          '@id': `${siteUrl}/#website`,
+          name: organization.name,
+          url: siteUrl,
+        },
+      },
       {
         '@type': 'BlogPosting',
+        '@id': `${canonicalUrl.value}#article`,
         headline: post.value.title,
         description: post.value.description,
         datePublished: post.value.date,
-        dateModified: post.value.date,
+        dateModified: post.value.updated || post.value.date,
         mainEntityOfPage: canonicalUrl.value,
         url: canonicalUrl.value,
         image: ogImage.value || undefined,
         author: post.value.author
           ? { '@type': 'Person', name: post.value.author }
-          : { '@type': 'Organization', name: config.nameSite || 'SK Soluciones' },
-        publisher: {
-          '@type': 'Organization',
-          name: config.nameSite || 'SK Soluciones',
-          logo: config.organizationLogo
-            ? { '@type': 'ImageObject', url: config.organizationLogo }
-            : undefined,
-        },
+          : { '@id': organization['@id'] },
+        publisher: { '@id': organization['@id'] },
         keywords: keywords?.join(', ') || undefined,
         inLanguage: 'es-CO',
       },
@@ -78,6 +91,13 @@ const jsonLd = computed(() => {
       },
     ],
   }
+})
+
+const pageTitle = computed(() => {
+  const baseTitle = post.value?.title || 'Artículo'
+  const siteName = config.nameSite || 'SK Soluciones'
+  const withSite = `${baseTitle} | ${siteName}`
+  return withSite.length <= 60 ? withSite : baseTitle
 })
 
 useHead(() => {
@@ -95,6 +115,9 @@ useHead(() => {
     { name: 'twitter:title', content: post.value?.title || '' },
     { name: 'twitter:description', content: post.value?.description || '' },
   ]
+  if (post.value?.updated) {
+    meta.push({ property: 'article:modified_time', content: post.value.updated })
+  }
   if (ogImage.value) {
     meta.push({ property: 'og:image', content: ogImage.value })
     meta.push({ name: 'twitter:image', content: ogImage.value })
@@ -107,7 +130,7 @@ useHead(() => {
     })
   }
   return {
-    title: `${post.value?.title || 'Artículo'} | ${config.nameSite || 'SK Soluciones'}`,
+    title: pageTitle.value,
     meta,
     link: [{ rel: 'canonical', href: canonicalUrl.value }],
     script: scripts,
