@@ -112,7 +112,7 @@ Caduca a los 8 años contados desde la mora y se pide por escrito. No se le agre
 ---
 
 <!-- type: body-explanation -->
-## Sin aviso de 20 días no hay reporte válido
+## Sin aviso de 20 días: cuándo puede pedir el retiro
 
 Antes de reportarlo, la fuente (banco, cooperativa, comercio) debe avisarle con 20 días calendario de antelación [Caracol Radio](https://caracol.com.co/2026/09/20/modelo-de-derecho-de-peticion-para-solicitar-salir-de-datacredito-2026-quienes-pueden-hacerlo/).
 
@@ -122,7 +122,7 @@ Cómo se prueba: la entidad debe guardar guía de correo certificado de empresa 
 
 Para deudas pequeñas, la regla es más dura para la entidad: si es ≤15% de 1 SMLMV, deben hacerle 2 comunicaciones en días diferentes y esperar 20 días desde la última antes de reportar.
 
-Si lo reportaron por una factura de $80.000 de telefonía sin aviso, ese reporte tiene alta probabilidad de retiro por falta de aviso.
+Si lo reportaron por una factura de $80.000 de telefonía sin aviso, puede pedir el retiro por falta de aviso: si ya pagó, el retiro es inmediato; si no ha pagado, se retira y la fuente puede volver a reportar tras avisarle bien los 20 días.
 
 ---
 
@@ -232,7 +232,7 @@ Su score no sube por arte de magia al borrar. Datacrédito y TransUnion actualiz
 
 **¿Si pago hoy me borran mañana?** No. Si su mora fue de 6 meses, le quedan 12 meses. Si fue de 3 años, le quedan 4 años.
 
-**¿Puedo salir sin pagar?** Solo si pasaron 8 años desde la mora y pide caducidad, o si nunca le avisaron 20 días y pide retiro por falta de aviso. Fuera de eso, sin pago no hay borrado.
+**¿Puedo salir sin pagar?** No de forma definitiva. Si pasaron 8 años desde la mora puede pedir la caducidad. Si nunca le avisaron 20 días, puede pedir el retiro: si ya pagó, es inmediato; si la deuda sigue pendiente, se retira pero la fuente puede volver a reportar tras avisarle bien los 20 días. Fuera de eso, sin pago no hay borrado.
 
 **¿La amnistía de 6 meses sigue?** No. Fue régimen de transición ya vencido de la Ley 2157.
 

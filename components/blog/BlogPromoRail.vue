@@ -88,7 +88,7 @@ function goToAsesoria() {
               d="M5 13l4 4L19 7"
             />
           </svg>
-          <span>Petición formal y silencio positivo (15+8 días)</span>
+          <span>Petición formal (15 días hábiles + 8 de prórroga)</span>
         </li>
       </ul>
 

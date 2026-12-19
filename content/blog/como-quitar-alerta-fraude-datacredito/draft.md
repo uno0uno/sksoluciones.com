@@ -82,7 +82,7 @@ La alerta preventiva y la corrección del reporte son trámites distintos. La fu
 <!-- type: faq -->
 ## Preguntas frecuentes
 
-**¿Quitar la alerta borra mi reporte negativo?** No. Son cosas distintas. La alerta es aviso preventivo; el reporte se borra por permanencia, falta de aviso 20 días o corrección por fraude.
+**¿Quitar la alerta borra mi reporte negativo?** No. Son cosas distintas. La alerta es aviso preventivo; el reporte se retira por permanencia, por [falta de aviso de 20 días](/blog/reporte-datacredito-sin-aviso-20-dias) o por corrección cuando hay fraude.
 
 **¿Cuánto demora en actualizarse?** Depende del trámite y del sistema. Consulte el plazo informado por Experian al radicar y conserve el comprobante.
 
