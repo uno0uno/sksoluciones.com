@@ -36,7 +36,7 @@ sources_used:
 ---
 
 > **TL;DR — 45 segundos**
-> - La fuente debe avisarle con 20 días calendario (no hábiles) antes de reportarlo (Ley 1266 art. 12). Sin esa comunicación previa, puede pedir el retiro: inmediato si ya pagó; si no ha pagado, se retira y la fuente puede volver a reportarlo tras avisarle bien los 20 días.
+> - La fuente debe avisarle con 20 días calendario (no hábiles) antes de reportarlo (Ley 1266 art. 12). Sin esa comunicación previa, el reporte no procede, esté o no pagada la deuda: si ya pagó, puede pedir el retiro inmediato; si no ha pagado, se retira y la fuente puede volver a reportarlo tras avisarle bien los 20 días.
 > - Si la deuda ya está pagada y no hubo aviso, el retiro es inmediato.
 > - Si no ha pagado, el reporte se retira, pero la fuente puede volver a reportarlo después de avisarle bien los 20 días.
 > - Si la obligación es de hasta el 15% de 1 SMLMV (2026: $262.636), deben enviar dos comunicaciones en días distintos y los 20 días cuentan desde la segunda. La fuente además debe reportar máximo dentro de 18 meses desde la mora; si lo hace después, es extemporáneo y puede reclamarse, sin que eso borre el reporte automáticamente.
@@ -49,7 +49,7 @@ sources_used:
 
 Ejemplo: usted tenía una mora de 3 meses con un comercio, pagó, y al solicitar un crédito le dicen que sigue reportado en Datacrédito. Nunca recibió carta ni mensaje de aviso previo, y le dicen que "así funciona".
 
-Esta situación tiene una regla precisa: la **Ley 1266 de 2008, artículo 12**, exige un aviso de 20 días calendario antes del reporte. Sin ese aviso, usted puede pedir el retiro. En esta guía explicamos cuándo aplica, qué cambia si pagó o no, y cómo pedirlo por escrito sin prometer resultados.
+Esta situación tiene una regla precisa: la **Ley 1266 de 2008, artículo 12**, exige un aviso de 20 días calendario antes del reporte. Sin ese aviso, el reporte no procede, esté o no pagada la deuda, y usted puede pedir el retiro. En esta guía explicamos cuándo aplica, qué cambia si pagó o no, y cómo pedirlo por escrito sin prometer resultados.
 
 En este artículo encontrará:
 - Qué exige el aviso de 20 días y a quién obliga
@@ -78,7 +78,7 @@ Hay tres puntos que conviene tener claros:
 <!-- type: body-explanation -->
 ## Reporte sin aviso: pagado o no pagado
 
-La consecuencia depende de si la obligación ya está pagada:
+Sin la comunicación previa de 20 días calendario, el reporte no procede, esté o no pagada la deuda (Ley 1266, artículo 12). La consecuencia práctica cambia según si la obligación ya está pagada:
 
 * **Deuda pagada y sin aviso:** el retiro es inmediato. Usted anexa el paz y salvo y pide el retiro por falta de aviso del art. 12.
 * **Deuda no pagada y sin aviso:** el reporte se retira, pero la fuente **puede volver a reportarlo** después de avisarle bien los 20 días. No es un reporte "nulo" ni le permite salir sin pagar de forma definitiva: es un retiro hasta que la entidad cumpla el procedimiento.

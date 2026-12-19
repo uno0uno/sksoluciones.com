@@ -30,7 +30,7 @@ sources_used:
 > **TL;DR — 45 segundos**
 > - Si ya pagó, el reporte dura el doble de la mora, máximo 4 años. Si estuvo 5 meses en mora, dura 10 meses después del pago.
 > - Si nunca pagó, caduca a los 8 años desde que entró en mora y deben borrarlo.
-> - Si no le avisaron 20 días antes de reportarlo, puede pedir retiro inmediato si la deuda está pagada; si no, se retira pero pueden volver a reportar tras avisar.
+> - Si no le avisaron 20 días calendario antes de reportarlo, el reporte no procede, esté o no pagada la deuda (Ley 1266, art. 12). Si ya pagó, puede pedir el retiro inmediato; si no ha pagado, se retira y la fuente puede volver a reportar tras avisarle bien los 20 días.
 > - La amnistía de 12 meses de la Ley 2157 ya pasó: hoy no hay borrado en 6 meses por pagar rápido.
 > - ¿Solo quiere cancelar la suscripción de MiDatacrédito? Eso no borra el reporte: pasos, precios oficiales 2026 y canales están en la primera sección.
 > - Suplantación (un crédito que usted no pidió) se borra con denuncia por falsedad personal y petición especial, no con este flujo.
@@ -104,7 +104,11 @@ Envíelo al correo oficial y guarde el radicado y la respuesta. Si el plan se co
 <!-- type: body-explanation -->
 ## Cuánto dura el reporte si ya pagó
 
-La regla está en el artículo 13 de la Ley 1266, modificado por la Ley 2157 [DAPRE](https://dapre.presidencia.gov.co/normativa/normativa/LEY%202157%20DEL%2029%20DE%20OCTUBRE%20DE%202021.pdf) y explicada por Datacrédito Experian: el dato negativo permanece el doble del tiempo que estuviste en mora, máximo 4 años contados desde que pagas [Datacrédito](https://www.datacredito.com.co/noticias/ley-borron-y-cuenta-nueva).
+La regla está en el artículo 13 de la Ley 1266, modificado por el artículo 3 de la Ley 2157 [DAPRE](https://dapre.presidencia.gov.co/normativa/normativa/LEY%202157%20DEL%2029%20DE%20OCTUBRE%20DE%202021.pdf) y explicada por Datacrédito Experian: el dato negativo permanece el doble del tiempo que usted estuvo en mora, máximo 4 años contados desde que paga [Datacrédito](https://www.datacredito.com.co/noticias/ley-borron-y-cuenta-nueva).
+
+### ¿Cuánto demora Datacrédito en quitar un reporte?
+
+Después de pagar, usted no tiene que pedir que actualicen nada: la ley exige a la fuente reportar al operador, como mínimo una vez al mes, las novedades sobre sus datos, para que este los actualice en el menor tiempo posible [Ley 2157 de 2021, artículo 8](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=173246). Por eso, el cambio puede tardar hasta un mes en reflejarse en su historial. Si ya pasó ese plazo y el reporte sigue apareciendo, pida la actualización por escrito con el soporte de pago.
 
 **Ejemplos con la regla vigente:**
 
@@ -133,7 +137,7 @@ Caduca a los 8 años contados desde la mora y se pide por escrito. No se le agre
 
 Antes de reportarlo, la fuente (banco, cooperativa, comercio) debe avisarle con 20 días calendario de antelación [Caracol Radio](https://caracol.com.co/2026/09/20/modelo-de-derecho-de-peticion-para-solicitar-salir-de-datacredito-2026-quienes-pueden-hacerlo/).
 
-Si no le avisaron 20 días calendario antes, puede pedir retiro inmediato si la deuda está pagada; si no está pagada, se retira pero la fuente puede volver a reportar tras avisar bien. No es "nulo" ni le permite salir sin pagar. El trámite está detallado en [Reporte Datacrédito sin aviso 20 días: cómo pedir retiro](/blog/reporte-datacredito-sin-aviso-20-dias).
+Si no le avisaron 20 días calendario antes, el reporte no procede, esté o no pagada la deuda [Ley 1266, art. 12](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34488). Si ya pagó, puede pedir el retiro inmediato; si no ha pagado, se retira y la fuente puede volver a reportar tras avisarle bien los 20 días. No es "nulo" ni le permite salir sin pagar de forma definitiva. El trámite está detallado en [Reporte Datacrédito sin aviso 20 días: cómo pedir retiro](/blog/reporte-datacredito-sin-aviso-20-dias).
 
 Cómo se prueba: la entidad debe guardar guía de correo certificado de empresa postal autorizada. Si no la tiene, la Corte Constitucional ha ordenado el retiro. En su petición pida expresamente "copia de la comunicación previa de 20 días con guía postal".
 
@@ -146,7 +150,7 @@ Si lo reportaron por una factura de $80.000 de telefonía sin aviso, puede pedir
 <!-- type: body-data -->
 ## La amnistía de 6 meses ya no aplica
 
-Mucha gente llega diciendo "pago y a los 6 meses me borran". Eso fue el régimen de transición de la Ley 2157: si pagabas dentro de los 12 meses siguientes a su vigencia (2021-2022), el dato duraba máximo 6 meses.
+Mucha gente llega diciendo "pago y a los 6 meses me borran". Eso fue el régimen de transición de la Ley 2157: si pagaba dentro de los 12 meses siguientes a su vigencia (2021-2022), el dato duraba máximo 6 meses.
 
 Ese año ya pasó. Hoy rige la norma ordinaria: doble de la mora o 4 años, y 8 años sin pago. No hay atajo de 6 meses por pagar rápido en 2026.
 
@@ -164,7 +168,7 @@ Hágalo por escrito y simultáneo a la entidad que lo reportó y a la central (D
 1. Encabezado: ciudad, fecha, destinatario (Banco X y Datacrédito Experian), asunto "Derecho de petición - solicitud retiro reporte negativo".
 2. Hechos: producto, fecha de mora, fecha de pago (si pagó) con soporte, o fecha de mora inicial si pide 8 años.
 3. Petición: solicite retiro por cumplimiento de permanencia (doble/4 años) o por caducidad 8 años o por falta de aviso 20 días.
-4. Fundamentos: cita art. 13 Ley 1266 modificado por Ley 2157 y art. 12 para aviso.
+4. Fundamentos: cita art. 13 Ley 1266 modificado por el art. 3 de la Ley 2157 y art. 12 para aviso.
 5. Pruebas: paz y salvo, extracto, pantallazo de MiDatacrédito, copia de cédula.
 6. Notificación: correo y dirección donde le responden.
 
@@ -230,7 +234,7 @@ No necesita abogado para esto. Copie y pegue este modelo y cambie lo que está e
 > Señores [Banco X / Datacrédito Experian] - [Dirección]
 > Yo, [nombre] CC [número] de [ciudad], solicito:
 > 1. Retiro del reporte negativo de la obligación [número de crédito] reportada como [en mora/castigada] desde [fecha mora] y pagada el [fecha pago] o aún sin pago.
-> 2. Fundamento: art. 13 Ley 1266 modificado por Ley 2157 (doble de la mora máximo 4 años / caducidad 8 años) y art. 12 para aviso previo de 20 días. [Elige uno: "Mi mora fue de [X] meses y ya pasaron [Y] meses desde el pago, superando el doble" / "Han pasado más de 8 años desde la mora sin demanda" / "No recibí comunicación previa de 20 días, solicito copia de la guía postal"].
+> 2. Fundamento: art. 13 Ley 1266 modificado por el art. 3 de la Ley 2157 (doble de la mora máximo 4 años / caducidad 8 años) y art. 12 para aviso previo de 20 días. [Elige uno: "Mi mora fue de [X] meses y ya pasaron [Y] meses desde el pago, superando el doble" / "Han pasado más de 8 años desde la mora sin demanda" / "No recibí comunicación previa de 20 días, solicito copia de la guía postal"].
 > 3. Pruebas: paz y salvo del [fecha], pantallazo Midatacrédito, copia cédula.
 > 4. Notificación a [correo] y [dirección].
 >
@@ -249,7 +253,7 @@ Su score no sube por arte de magia al borrar. Datacrédito y TransUnion actualiz
 
 **¿Si pago hoy me borran mañana?** No. Si su mora fue de 6 meses, le quedan 12 meses. Si fue de 3 años, le quedan 4 años.
 
-**¿Puedo salir sin pagar?** No de forma definitiva. Si pasaron 8 años desde la mora puede pedir la caducidad. Si nunca le avisaron 20 días, puede pedir el retiro: si ya pagó, es inmediato; si la deuda sigue pendiente, se retira pero la fuente puede volver a reportar tras avisarle bien los 20 días. Fuera de eso, sin pago no hay borrado.
+**¿Puedo salir sin pagar?** No de forma definitiva. Si pasaron 8 años desde la mora puede pedir la caducidad. Si nunca le avisaron 20 días calendario, el reporte no procede, esté o no pagada la deuda, y puede pedir el retiro: si ya pagó, es inmediato; si la deuda sigue pendiente, se retira pero la fuente puede volver a reportar tras avisarle bien los 20 días. Fuera de eso, sin pago no hay borrado.
 
 **¿La amnistía de 6 meses sigue?** No. Fue régimen de transición ya vencido de la Ley 2157.
 

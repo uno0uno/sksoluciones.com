@@ -116,7 +116,7 @@ El artículo 8 establece que, cuando una persona informa a la entidad que fue su
 
 La entidad debe comunicarle que tiene 20 días hábiles para presentar ante la Fiscalía la denuncia por falsedad personal y delitos conexos, y entregar los soportes correspondientes. No espere a que termine la revisión interna para pedir que se active la suspensión: informe por un canal escrito y conserve el número de radicado.
 
-La ley contempla que, si la persona no presenta la denuncia y los soportes dentro del plazo comunicado, la entidad puede reanudar el cobro y actualizar la información correspondiente. La Corte Constitucional precisó que la expresión sobre efectuar el reporte debe entenderse como la actualización de la información por la reanudación del cobro, no como un reporte negativo nuevo por el solo hecho de retomar el cobro (Sentencia C-413 de 2025).
+La ley contempla que, si la persona no presenta la denuncia y los soportes dentro del plazo comunicado, la entidad puede reanudar el cobro y efectuar el reporte (artículo 8 y parágrafo 1).
 
 ### La entidad también debe denunciar
 
@@ -213,7 +213,7 @@ No cuente todos los plazos desde el mismo día. El de 10 días para cotejar empi
 
 **¿La marca "Víctima de Falsedad Personal" baja el puntaje?** La ley dice que no es un reporte negativo ni puede reducir la calificación de riesgo o alterar los estudios crediticios.
 
-**¿Qué significa que la entidad actualice la información si reanuda el cobro?** La Corte explicó que el reporte del artículo 8 se refiere a actualizar la información sobre la reanudación del cobro; no significa crear automáticamente un nuevo reporte negativo por reanudarlo.
+**¿Qué pasa si no presento la denuncia en el plazo?** La ley contempla que la entidad puede reanudar el cobro y efectuar el reporte (artículo 8 y parágrafo 1). Por eso, radique la denuncia y los soportes dentro del término que le comuniquen.
 
 ---
 
@@ -226,6 +226,4 @@ No cuente todos los plazos desde el mismo día. El de 10 días para cotejar empi
 
 Cuéntenos por escrito en [asesoría inicial](/landing/asesoria-inicial#consulta) qué obligación no reconoce, si aparece en su historial y qué respuesta recibió de la entidad. Revisamos los documentos disponibles y le indicamos qué parte de la ruta de la Ley 2573 podría corresponder a su caso. Para revisar la norma completa, vuelva a los enlaces oficiales del inicio; para un formato de solicitud, consulte el [modelo de derecho de petición](/blog/modelo-derecho-peticion-ley-2573).
 
-<!-- END ARTICLE — INTERNAL NOTES BELOW, STRIP AT PUBLISH -->
-
-Internal review note: This draft incorporates C-413/25 conditions that are not yet reflected in the SK Soluciones AGENTS.md legal fixed sheet (verified 2026-10-14). Carlos Salamanca must approve the exact interpretation and update the SSoT before publication. No publication without his review.
+<!-- END ARTICLE -->

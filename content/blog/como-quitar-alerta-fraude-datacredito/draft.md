@@ -19,7 +19,9 @@ sources_used:
 
 > **TL;DR — 40 segundos**
 > - Una alerta asociada a fraude y un reporte negativo no son necesariamente lo mismo. Primero identifique qué mensaje aparece en su historia de crédito.
-> - Si usted activó una alerta preventiva, consulte las opciones vigentes de su cuenta o el centro de ayuda oficial de Experian para modificarla. Los nombres de las opciones pueden cambiar.
+> - Según lo que Experian informó a la prensa, la alerta dura **6 meses**, se puede eliminar antes o renovar desde su perfil en Midatacrédito y es **gratuita** [Valora Analitik (2022)](https://www.valoraanalitik.com/evite-ser-suplantado-active-alertas-centrales-de-riesgo/) [Portafolio (2023)](https://www.portafolio.co/mis-finanzas/creditos/como-activar-alertas-para-saber-si-lo-estan-suplantando-en-central-de-riesgo-589758). Confirme el estado en los canales oficiales: **(601) 743 0606**, **servicioalciudadano@experian.com** o un **Centro de Experiencia**.
+> - La leyenda **"Víctima de Falsedad Personal"** está prevista en el artículo 7 de la Ley 2573 de 2026; la incluye la fuente, no es un reporte negativo, no baja el puntaje y no se maneja desde Midatacrédito.
+> - Si usted activó una alerta preventiva, consulte las opciones vigentes de su cuenta o los canales oficiales de Experian para modificarla. Los nombres de las opciones pueden cambiar.
 > - Si aparece una obligación que no reconoce, no se limite a retirar una alerta: solicite revisión y corrección de la información conforme al artículo 7 de la Ley 2573, cuando aplique.
 
 ---
@@ -31,7 +33,9 @@ Caso ilustrativo: los datos son ficticios. Usted reportó la pérdida de su docu
 En este artículo encontrará:
 - Diferencia entre alerta antifraude y reporte negativo
 - Cómo activar y cómo quitar la alerta en Midatacrédito paso a paso
+- Cuánto dura la alerta (6 meses), cómo se elimina o renueva y los canales oficiales de Experian
 - Cuándo quitarla y cuándo dejarla
+- Qué significa la leyenda "Víctima de Falsedad Personal" y el plazo "15+8"
 - Qué hacer si no le quitan la alerta o si la alerta es por crédito suplantado
 
 ---
@@ -53,6 +57,33 @@ Ingrese únicamente desde el sitio o la aplicación oficial de Midatacrédito. R
 Antes de modificarla, guarde una captura del aviso y del trámite. Si no encuentra una opción para cambiarla o no entiende qué efecto tendría, solicite orientación al servicio oficial de Experian desde su cuenta. No comparta claves ni códigos de verificación con terceros.
 
 Si la alerta se relaciona con un documento perdido o una suplantación reciente, valore mantener las medidas preventivas mientras aclara el caso. Como las opciones de la plataforma pueden cambiar, confirme las instrucciones vigentes desde su cuenta oficial.
+
+---
+
+<!-- type: body-explanation -->
+## ¿Cuánto dura la alerta y cómo se quita?
+
+Según lo que Experian informó a la prensa, cada alerta de suplantación permanece activa **6 meses** desde su creación; se puede **eliminar antes** del plazo o **renovar** cuantas veces se requiera desde su perfil personal en Midatacrédito, y el trámite es **gratuito** [Valora Analitik (2022)](https://www.valoraanalitik.com/evite-ser-suplantado-active-alertas-centrales-de-riesgo/) [Portafolio (2023)](https://www.portafolio.co/mis-finanzas/creditos/como-activar-alertas-para-saber-si-lo-estan-suplantando-en-central-de-riesgo-589758).
+
+Para confirmar el estado de su alerta o los canales vigentes, use los canales oficiales de Experian: línea **(601) 743 0606**, correo **servicioalciudadano@experian.com** o un **Centro de Experiencia** [Midatacrédito - Servicio al cliente](https://www.midatacredito.com/contactanos) [DataCrédito - Centros de Experiencia](https://www.datacredito.com.co/centroexperiencia).
+
+Las opciones de la plataforma pueden cambiar; confirme en su cuenta o por esos canales antes de pagar a terceros.
+
+---
+
+<!-- type: body-explanation -->
+## ¿Qué significa la leyenda "Víctima de Falsedad Personal"?
+
+La leyenda **"Víctima de Falsedad Personal"** está prevista en el artículo 7 de la Ley 2573 de 2026 y la incluye la fuente en el reporte que envía a la central de riesgo. No es un reporte negativo, no baja el puntaje ni la calificación de riesgo, y no se activa ni se quita desde Midatacrédito: la maneja la fuente [Ley 2573 de 2026](https://dapre.presidencia.gov.co/normativa/normativa/LEY%20No.%202573%20DEL%2019%20DE%20MAYO%20DE%202026.pdf).
+
+Si ya aparece esa leyenda, no intente borrarla desde la plataforma ni pague intermediarios. Si cree que la fuente no la ha registrado o que sus datos siguen mal, solicite la corrección por escrito y guarde el radicado.
+
+---
+
+<!-- type: body-explanation -->
+## ¿Qué significa el plazo "15+8"?
+
+Las peticiones y reclamos se resuelven en **15 días hábiles**, prorrogables por **8 días hábiles más** [Ley 1266 de 2008, artículo 16](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34488). Si no le responden dentro de ese término, la ley prevé que la solicitud se entiende aceptada (silencio del artículo 16, numeral 8, adicionado por la Ley 2157; no es un silencio administrativo positivo, [Corte Constitucional C-282 de 2021](https://www.corteconstitucional.gov.co/relatoria/2021/C-282-21)). Úselo como argumento y, si no cumplen, acuda a la Superintendencia de Industria y Comercio (SIC) o a la Superintendencia Financiera de Colombia (SFC), según la entidad.
 
 ---
 
@@ -82,11 +113,17 @@ La alerta preventiva y la corrección del reporte son trámites distintos. La fu
 <!-- type: faq -->
 ## Preguntas frecuentes
 
-**¿Quitar la alerta borra mi reporte negativo?** No. Son cosas distintas. La alerta es aviso preventivo; el reporte se retira por permanencia, por [falta de aviso de 20 días](/blog/reporte-datacredito-sin-aviso-20-dias) o por corrección cuando hay fraude.
+**¿Quitar la alerta borra mi reporte negativo?** No. Son cosas distintas. La alerta es aviso preventivo; el reporte se retira por permanencia, por [falta de aviso previo de 20 días calendario](/blog/reporte-datacredito-sin-aviso-20-dias) o por corrección cuando hay fraude.
+
+**¿Quién quita la leyenda "Víctima de Falsedad Personal"?** La fuente que reporta la obligación. No se maneja desde Midatacrédito ni es un reporte negativo; no baja el puntaje (Ley 2573, artículo 7).
+
+**¿Cuánto dura la alerta y cuánto cuesta?** Según lo informado por Experian a la prensa, 6 meses desde su creación, es gratuita y se puede eliminar antes o renovar desde su perfil en Midatacrédito [Valora Analitik (2022)](https://www.valoraanalitik.com/evite-ser-suplantado-active-alertas-centrales-de-riesgo/) [Portafolio (2023)](https://www.portafolio.co/mis-finanzas/creditos/como-activar-alertas-para-saber-si-lo-estan-suplantando-en-central-de-riesgo-589758).
+
+**¿Cuánto demora la respuesta?** 15 días hábiles, prorrogables por 8 días hábiles más. Si no responden, la solicitud se entiende aceptada (artículo 16, numeral 8, Ley 1266; no es silencio administrativo positivo, C-282 de 2021).
 
 **¿Cuánto demora en actualizarse?** Depende del trámite y del sistema. Consulte el plazo informado por Experian al radicar y conserve el comprobante.
 
-**¿Me cobran por cambiarla?** Consulte las condiciones vigentes en su cuenta o con el servicio oficial de Experian. Desconfíe de terceros que pidan sus claves o prometan borrar obligaciones legítimas.
+**¿Me cobran por cambiarla?** Consulte las condiciones vigentes en su cuenta o con los canales oficiales de Experian. Desconfíe de terceros que pidan sus claves o prometan borrar obligaciones legítimas.
 
 ---
 
